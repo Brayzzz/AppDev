@@ -1,0 +1,1293 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+   xmlns:android="http://schemas.android.com/apk/res/android"
+   xmlns:app="http://schemas.android.com/apk/res-auto"
+   xmlns:tools="http://schemas.android.com/tools"
+   android:layout_width="match_parent"
+   android:layout_height="match_parent"
+   android:background="#F3F8FF"
+   tools:ignore="HardcodedText,UseCompatTextViewDrawableXml">
+
+
+   <!-- Scrolling content -->
+   <ScrollView
+       android:layout_width="0dp"
+       android:layout_height="0dp"
+       android:fillViewport="true"
+       android:scrollbars="none"
+       app:layout_constraintTop_toTopOf="parent"
+       app:layout_constraintBottom_toTopOf="@id/bottomNav"
+       app:layout_constraintStart_toStartOf="parent"
+       app:layout_constraintEnd_toEndOf="parent">
+
+
+       <LinearLayout
+           android:layout_width="match_parent"
+           android:layout_height="wrap_content"
+           android:orientation="vertical"
+           android:paddingHorizontal="20dp"
+           android:paddingTop="24dp"
+           android:paddingBottom="20dp">
+
+
+           <!-- Title -->
+           <TextView
+               android:id="@+id/tvBookingsTitle"
+               android:layout_width="match_parent"
+               android:layout_height="wrap_content"
+               android:fontFamily="@font/heavitas"
+               android:lineSpacingMultiplier="0.95"
+               android:text="AVAILABLE BOOKINGS"
+               android:textColor="#2F7BEA"
+               android:textSize="38sp" />
+
+
+           <!-- Subtitle -->
+           <TextView
+               android:layout_width="match_parent"
+               android:layout_height="wrap_content"
+               android:layout_marginTop="8dp"
+               android:fontFamily="@font/garet"
+               android:text="Handpicked Philippine tours with local guides,
+               small groups and honest prices."
+               android:textColor="#000000"
+               android:textSize="12sp"
+               android:textStyle="bold" />
+
+
+           <!-- Search -->
+           <EditText
+               android:id="@+id/etSearch"
+               android:layout_width="match_parent"
+               android:layout_height="50dp"
+               android:layout_marginTop="16dp"
+               android:background="@drawable/bg_neo_card"
+               android:drawableStart="@drawable/ic_search"
+               android:drawablePadding="10dp"
+               android:fontFamily="@font/garet"
+               android:hint="SEARCH BY TRIP, ISLAND OR REGION"
+               android:importantForAutofill="no"
+               android:inputType="text"
+               android:paddingStart="14dp"
+               android:paddingTop="0dp"
+               android:paddingEnd="17dp"
+               android:paddingBottom="3dp"
+               android:textColor="#000000"
+               android:textColorHint="#8A8A8A"
+               android:textSize="11sp"
+               android:textStyle="bold" />
+
+
+           <!-- Filters button -->
+           <FrameLayout
+               android:id="@+id/btnFilters"
+               android:layout_width="match_parent"
+               android:layout_height="46dp"
+               android:layout_marginTop="12dp"
+               android:background="@drawable/bg_neo_filter"
+               android:clickable="true"
+               android:focusable="true">
+
+
+               <TextView
+                   android:layout_width="wrap_content"
+                   android:layout_height="wrap_content"
+                   android:layout_gravity="center"
+                   android:layout_marginEnd="3dp"
+                   android:layout_marginBottom="3dp"
+                   android:fontFamily="@font/garet"
+                   android:text="FILTERS"
+                   android:textColor="#000000"
+                   android:textSize="13sp"
+                   android:textStyle="bold" />
+
+
+               <ImageView
+                   android:layout_width="28dp"
+                   android:layout_height="28dp"
+                   android:layout_gravity="end|center_vertical"
+                   android:layout_marginEnd="16dp"
+                   android:layout_marginBottom="3dp"
+                   android:contentDescription="Open filters"
+                   app:srcCompat="@drawable/ic_chevron_down" />
+           </FrameLayout>
+
+
+           <!-- Count -->
+           <TextView
+               android:id="@+id/tvTripCount"
+               android:layout_width="wrap_content"
+               android:layout_height="wrap_content"
+               android:layout_marginTop="12dp"
+               android:fontFamily="@font/garet"
+               android:text="9 trips found"
+               android:textColor="#000000"
+               android:textSize="12sp"
+               android:textStyle="bold" />
+
+
+           <!--  Trip Infos -->
+           <LinearLayout
+               android:layout_width="match_parent"
+               android:layout_height="wrap_content"
+               android:layout_marginTop="8dp"
+               android:orientation="horizontal">
+
+
+               <!-- 1. El Nido Island Escape -->
+               <LinearLayout
+                   android:layout_width="0dp"
+                   android:layout_height="wrap_content"
+                   android:layout_weight="1"
+                   android:layout_marginEnd="4dp"
+                   android:background="@drawable/bg_neo_card"
+                   android:orientation="vertical"
+                   android:paddingLeft="2dp"
+                   android:paddingTop="2dp"
+                   android:paddingRight="5dp"
+                   android:paddingBottom="5dp">
+
+
+                   <FrameLayout
+                       android:layout_width="match_parent"
+                       android:layout_height="78dp">
+
+
+                       <com.google.android.material.imageview.ShapeableImageView
+                           android:layout_width="match_parent"
+                           android:layout_height="match_parent"
+                           android:contentDescription="El Nido Island Escape"
+                           app:srcCompat="@drawable/trip_elnido"
+                           style="@style/TripImage" />
+
+
+                       <TextView
+                           android:layout_width="wrap_content"
+                           android:layout_height="wrap_content"
+                           android:layout_gravity="top|start"
+                           android:layout_margin="6dp"
+                           android:text="4D 3N"
+                           style="@style/TripChip.Blue" />
+
+
+                       <TextView
+                           android:layout_width="wrap_content"
+                           android:layout_height="wrap_content"
+                           android:layout_gravity="top|end"
+                           android:layout_margin="6dp"
+                           android:text="4.8"
+                           style="@style/TripChip.Green" />
+                   </FrameLayout>
+
+
+                   <LinearLayout
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       style="@style/TripInfo">
+
+
+                       <TextView
+                           android:layout_width="match_parent"
+                           android:layout_height="wrap_content"
+                           android:text="EL NIDO ISLAND ESCAPE"
+                           style="@style/TripTitle" />
+
+
+                       <TextView
+                           android:layout_width="match_parent"
+                           android:layout_height="wrap_content"
+                           android:layout_marginTop="3dp"
+                           android:text="EL NIDO, PALAWAN"
+                           style="@style/TripLocation" />
+
+
+                       <LinearLayout
+                           android:layout_width="match_parent"
+                           android:layout_height="wrap_content"
+                           android:layout_marginTop="4dp"
+                           android:gravity="bottom"
+                           android:orientation="horizontal">
+
+
+                           <TextView
+                               android:layout_width="wrap_content"
+                               android:layout_height="wrap_content"
+                               android:text="P7,599"
+                               style="@style/TripPrice" />
+
+
+                           <TextView
+                               android:layout_width="wrap_content"
+                               android:layout_height="wrap_content"
+                               android:layout_marginStart="6dp"
+                               android:layout_marginBottom="1dp"
+                               android:text="/ PERSON"
+                               style="@style/TripPerPerson" />
+
+
+                           <Space
+                               android:layout_width="0dp"
+                               android:layout_height="0dp"
+                               android:layout_weight="1" />
+
+
+                           <TextView
+                               android:layout_width="wrap_content"
+                               android:layout_height="wrap_content"
+                               android:layout_marginBottom="1dp"
+                               android:text="3 slots left"
+                               style="@style/TripSlots" />
+                       </LinearLayout>
+                   </LinearLayout>
+               </LinearLayout>
+
+
+               <!-- 2. Bohol Countryside And Island Tour -->
+               <LinearLayout
+                   android:layout_width="0dp"
+                   android:layout_height="wrap_content"
+                   android:layout_weight="1"
+                   android:layout_marginStart="4dp"
+                   android:background="@drawable/bg_neo_card"
+                   android:orientation="vertical"
+                   android:paddingLeft="2dp"
+                   android:paddingTop="2dp"
+                   android:paddingRight="5dp"
+                   android:paddingBottom="5dp">
+
+
+                   <FrameLayout
+                       android:layout_width="match_parent"
+                       android:layout_height="78dp">
+
+
+                       <com.google.android.material.imageview.ShapeableImageView
+                           android:layout_width="match_parent"
+                           android:layout_height="match_parent"
+                           android:contentDescription="Bohol Countryside And Island Tour"
+                           app:srcCompat="@drawable/trip_bohol"
+                           style="@style/TripImage" />
+
+
+                       <TextView
+                           android:layout_width="wrap_content"
+                           android:layout_height="wrap_content"
+                           android:layout_gravity="top|start"
+                           android:layout_margin="6dp"
+                           android:text="5D 4N"
+                           style="@style/TripChip.Blue" />
+
+
+                       <TextView
+                           android:layout_width="wrap_content"
+                           android:layout_height="wrap_content"
+                           android:layout_gravity="top|end"
+                           android:layout_margin="6dp"
+                           android:text="4.9"
+                           style="@style/TripChip.Green" />
+                   </FrameLayout>
+
+
+                   <LinearLayout
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       style="@style/TripInfo">
+
+
+                       <TextView
+                           android:layout_width="match_parent"
+                           android:layout_height="wrap_content"
+                           android:text="BOHOL COUNTRYSIDE AND ISLAND TOUR"
+                           style="@style/TripTitle" />
+
+
+                       <TextView
+                           android:layout_width="match_parent"
+                           android:layout_height="wrap_content"
+                           android:layout_marginTop="3dp"
+                           android:text="BOHOL"
+                           style="@style/TripLocation" />
+
+
+                       <LinearLayout
+                           android:layout_width="match_parent"
+                           android:layout_height="wrap_content"
+                           android:layout_marginTop="4dp"
+                           android:gravity="bottom"
+                           android:orientation="horizontal">
+
+
+                           <TextView
+                               android:layout_width="wrap_content"
+                               android:layout_height="wrap_content"
+                               android:text="P7,999"
+                               style="@style/TripPrice" />
+
+
+                           <TextView
+                               android:layout_width="wrap_content"
+                               android:layout_height="wrap_content"
+                               android:layout_marginStart="6dp"
+                               android:layout_marginBottom="1dp"
+                               android:text="/ PERSON"
+                               style="@style/TripPerPerson" />
+
+
+                           <Space
+                               android:layout_width="0dp"
+                               android:layout_height="0dp"
+                               android:layout_weight="1" />
+
+
+                           <TextView
+                               android:layout_width="wrap_content"
+                               android:layout_height="wrap_content"
+                               android:layout_marginBottom="1dp"
+                               android:text="3 slots left"
+                               style="@style/TripSlots" />
+                       </LinearLayout>
+                   </LinearLayout>
+               </LinearLayout>
+           </LinearLayout>
+
+
+           <LinearLayout
+               android:layout_width="match_parent"
+               android:layout_height="wrap_content"
+               android:layout_marginTop="8dp"
+               android:orientation="horizontal">
+
+
+               <!-- 3. Baguio Highland Escape -->
+               <LinearLayout
+                   android:layout_width="0dp"
+                   android:layout_height="wrap_content"
+                   android:layout_weight="1"
+                   android:layout_marginEnd="4dp"
+                   android:background="@drawable/bg_neo_card"
+                   android:orientation="vertical"
+                   android:paddingLeft="2dp"
+                   android:paddingTop="2dp"
+                   android:paddingRight="5dp"
+                   android:paddingBottom="5dp">
+
+
+                   <FrameLayout
+                       android:layout_width="match_parent"
+                       android:layout_height="78dp">
+
+
+                       <com.google.android.material.imageview.ShapeableImageView
+                           android:layout_width="match_parent"
+                           android:layout_height="match_parent"
+                           android:contentDescription="Baguio Highland Escape"
+                           app:srcCompat="@drawable/trip_baguio"
+                           style="@style/TripImage" />
+
+
+                       <TextView
+                           android:layout_width="wrap_content"
+                           android:layout_height="wrap_content"
+                           android:layout_gravity="top|start"
+                           android:layout_margin="6dp"
+                           android:text="3D 2N"
+                           style="@style/TripChip.Blue" />
+
+
+                       <TextView
+                           android:layout_width="wrap_content"
+                           android:layout_height="wrap_content"
+                           android:layout_gravity="top|end"
+                           android:layout_margin="6dp"
+                           android:text="4.7"
+                           style="@style/TripChip.Green" />
+                   </FrameLayout>
+
+
+                   <LinearLayout
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       style="@style/TripInfo">
+
+
+                       <TextView
+                           android:layout_width="match_parent"
+                           android:layout_height="wrap_content"
+                           android:text="BAGUIO HIGHLAND ESCAPE"
+                           style="@style/TripTitle" />
+
+
+                       <TextView
+                           android:layout_width="match_parent"
+                           android:layout_height="wrap_content"
+                           android:layout_marginTop="3dp"
+                           android:text="BAGUIO, BENGUET"
+                           style="@style/TripLocation" />
+
+
+                       <LinearLayout
+                           android:layout_width="match_parent"
+                           android:layout_height="wrap_content"
+                           android:layout_marginTop="4dp"
+                           android:gravity="bottom"
+                           android:orientation="horizontal">
+
+
+                           <TextView
+                               android:layout_width="wrap_content"
+                               android:layout_height="wrap_content"
+                               android:text="P5,699"
+                               style="@style/TripPrice" />
+
+
+                           <TextView
+                               android:layout_width="wrap_content"
+                               android:layout_height="wrap_content"
+                               android:layout_marginStart="6dp"
+                               android:layout_marginBottom="1dp"
+                               android:text="/ PERSON"
+                               style="@style/TripPerPerson" />
+
+
+                           <Space
+                               android:layout_width="0dp"
+                               android:layout_height="0dp"
+                               android:layout_weight="1" />
+                       </LinearLayout>
+                   </LinearLayout>
+               </LinearLayout>
+
+
+               <!-- 4. Siargao Surf And Island Adventure -->
+               <LinearLayout
+                   android:layout_width="0dp"
+                   android:layout_height="wrap_content"
+                   android:layout_weight="1"
+                   android:layout_marginStart="4dp"
+                   android:background="@drawable/bg_neo_card"
+                   android:orientation="vertical"
+                   android:paddingLeft="2dp"
+                   android:paddingTop="2dp"
+                   android:paddingRight="5dp"
+                   android:paddingBottom="5dp">
+
+
+                   <FrameLayout
+                       android:layout_width="match_parent"
+                       android:layout_height="78dp">
+
+
+                       <com.google.android.material.imageview.ShapeableImageView
+                           android:layout_width="match_parent"
+                           android:layout_height="match_parent"
+                           android:contentDescription="Siargao Surf And Island Adventure"
+                           app:srcCompat="@drawable/trip_siargao"
+                           style="@style/TripImage" />
+
+
+                       <TextView
+                           android:layout_width="wrap_content"
+                           android:layout_height="wrap_content"
+                           android:layout_gravity="top|start"
+                           android:layout_margin="6dp"
+                           android:text="3D 2N"
+                           style="@style/TripChip.Blue" />
+
+
+                       <TextView
+                           android:layout_width="wrap_content"
+                           android:layout_height="wrap_content"
+                           android:layout_gravity="top|end"
+                           android:layout_margin="6dp"
+                           android:text="4.6"
+                           style="@style/TripChip.Green" />
+                   </FrameLayout>
+
+
+                   <LinearLayout
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       style="@style/TripInfo">
+
+
+                       <TextView
+                           android:layout_width="match_parent"
+                           android:layout_height="wrap_content"
+                           android:text="SIARGAO SURF AND ISLAND ADVENTURE"
+                           style="@style/TripTitle" />
+
+
+                       <TextView
+                           android:layout_width="match_parent"
+                           android:layout_height="wrap_content"
+                           android:layout_marginTop="3dp"
+                           android:text="GENERAL LUNA, SIARGAO"
+                           style="@style/TripLocation" />
+
+
+                       <LinearLayout
+                           android:layout_width="match_parent"
+                           android:layout_height="wrap_content"
+                           android:layout_marginTop="4dp"
+                           android:gravity="bottom"
+                           android:orientation="horizontal">
+
+
+                           <TextView
+                               android:layout_width="wrap_content"
+                               android:layout_height="wrap_content"
+                               android:text="P8,499"
+                               style="@style/TripPrice" />
+
+
+                           <TextView
+                               android:layout_width="wrap_content"
+                               android:layout_height="wrap_content"
+                               android:layout_marginStart="6dp"
+                               android:layout_marginBottom="1dp"
+                               android:text="/ PERSON"
+                               style="@style/TripPerPerson" />
+
+
+                           <Space
+                               android:layout_width="0dp"
+                               android:layout_height="0dp"
+                               android:layout_weight="1" />
+                       </LinearLayout>
+                   </LinearLayout>
+               </LinearLayout>
+           </LinearLayout>
+
+
+           <LinearLayout
+               android:layout_width="match_parent"
+               android:layout_height="wrap_content"
+               android:layout_marginTop="8dp"
+               android:orientation="horizontal">
+
+
+               <!-- 5. Cebu South Canyoneering And Marine Safari -->
+               <LinearLayout
+                   android:layout_width="0dp"
+                   android:layout_height="wrap_content"
+                   android:layout_weight="1"
+                   android:layout_marginEnd="4dp"
+                   android:background="@drawable/bg_neo_card"
+                   android:orientation="vertical"
+                   android:paddingLeft="2dp"
+                   android:paddingTop="2dp"
+                   android:paddingRight="5dp"
+                   android:paddingBottom="5dp">
+
+
+                   <FrameLayout
+                       android:layout_width="match_parent"
+                       android:layout_height="78dp">
+
+
+                       <com.google.android.material.imageview.ShapeableImageView
+                           android:layout_width="match_parent"
+                           android:layout_height="match_parent"
+                           android:contentDescription="Cebu South Canyoneering And Marine Safari"
+                           app:srcCompat="@drawable/trip_cebu"
+                           style="@style/TripImage" />
+
+
+                       <TextView
+                           android:layout_width="wrap_content"
+                           android:layout_height="wrap_content"
+                           android:layout_gravity="top|start"
+                           android:layout_margin="6dp"
+                           android:text="4D 3N"
+                           style="@style/TripChip.Blue" />
+
+
+                       <TextView
+                           android:layout_width="wrap_content"
+                           android:layout_height="wrap_content"
+                           android:layout_gravity="top|end"
+                           android:layout_margin="6dp"
+                           android:text="4.8"
+                           style="@style/TripChip.Green" />
+                   </FrameLayout>
+
+
+                   <LinearLayout
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       style="@style/TripInfo">
+
+
+                       <TextView
+                           android:layout_width="match_parent"
+                           android:layout_height="wrap_content"
+                           android:text="CEBU SOUTH CANYONEERING AND MARINE SAFARI"
+                           style="@style/TripTitle" />
+
+
+                       <TextView
+                           android:layout_width="match_parent"
+                           android:layout_height="wrap_content"
+                           android:layout_marginTop="3dp"
+                           android:text="SOUTH CEBU"
+                           style="@style/TripLocation" />
+
+
+                       <LinearLayout
+                           android:layout_width="match_parent"
+                           android:layout_height="wrap_content"
+                           android:layout_marginTop="4dp"
+                           android:gravity="bottom"
+                           android:orientation="horizontal">
+
+
+                           <TextView
+                               android:layout_width="wrap_content"
+                               android:layout_height="wrap_content"
+                               android:text="P6,899"
+                               style="@style/TripPrice" />
+
+
+                           <TextView
+                               android:layout_width="wrap_content"
+                               android:layout_height="wrap_content"
+                               android:layout_marginStart="6dp"
+                               android:layout_marginBottom="1dp"
+                               android:text="/ PERSON"
+                               style="@style/TripPerPerson" />
+
+
+                           <Space
+                               android:layout_width="0dp"
+                               android:layout_height="0dp"
+                               android:layout_weight="1" />
+
+
+                           <TextView
+                               android:layout_width="wrap_content"
+                               android:layout_height="wrap_content"
+                               android:layout_marginBottom="1dp"
+                               android:text="3 slots left"
+                               style="@style/TripSlots" />
+                       </LinearLayout>
+                   </LinearLayout>
+               </LinearLayout>
+
+
+               <!-- 6. Sagada Mountain And Culture Expedition -->
+               <LinearLayout
+                   android:layout_width="0dp"
+                   android:layout_height="wrap_content"
+                   android:layout_weight="1"
+                   android:layout_marginStart="4dp"
+                   android:background="@drawable/bg_neo_card"
+                   android:orientation="vertical"
+                   android:paddingLeft="2dp"
+                   android:paddingTop="2dp"
+                   android:paddingRight="5dp"
+                   android:paddingBottom="5dp">
+
+
+                   <FrameLayout
+                       android:layout_width="match_parent"
+                       android:layout_height="78dp">
+
+
+                       <com.google.android.material.imageview.ShapeableImageView
+                           android:layout_width="match_parent"
+                           android:layout_height="match_parent"
+                           android:contentDescription="Sagada Mountain And Culture Expedition"
+                           app:srcCompat="@drawable/trip_sagada"
+                           style="@style/TripImage" />
+
+
+                       <TextView
+                           android:layout_width="wrap_content"
+                           android:layout_height="wrap_content"
+                           android:layout_gravity="top|start"
+                           android:layout_margin="6dp"
+                           android:text="4D 3N"
+                           style="@style/TripChip.Blue" />
+
+
+                       <TextView
+                           android:layout_width="wrap_content"
+                           android:layout_height="wrap_content"
+                           android:layout_gravity="top|end"
+                           android:layout_margin="6dp"
+                           android:text="4.7"
+                           style="@style/TripChip.Green" />
+                   </FrameLayout>
+
+
+                   <LinearLayout
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       style="@style/TripInfo">
+
+
+                       <TextView
+                           android:layout_width="match_parent"
+                           android:layout_height="wrap_content"
+                           android:text="SAGADA MOUNTAIN AND CULTURE EXPEDITION"
+                           style="@style/TripTitle" />
+
+
+                       <TextView
+                           android:layout_width="match_parent"
+                           android:layout_height="wrap_content"
+                           android:layout_marginTop="3dp"
+                           android:text="SAGADA, MT. PROVINCE"
+                           style="@style/TripLocation" />
+
+
+                       <LinearLayout
+                           android:layout_width="match_parent"
+                           android:layout_height="wrap_content"
+                           android:layout_marginTop="4dp"
+                           android:gravity="bottom"
+                           android:orientation="horizontal">
+
+
+                           <TextView
+                               android:layout_width="wrap_content"
+                               android:layout_height="wrap_content"
+                               android:text="P5,299"
+                               style="@style/TripPrice" />
+
+
+                           <TextView
+                               android:layout_width="wrap_content"
+                               android:layout_height="wrap_content"
+                               android:layout_marginStart="6dp"
+                               android:layout_marginBottom="1dp"
+                               android:text="/ PERSON"
+                               style="@style/TripPerPerson" />
+
+
+                           <Space
+                               android:layout_width="0dp"
+                               android:layout_height="0dp"
+                               android:layout_weight="1" />
+
+
+                           <TextView
+                               android:layout_width="wrap_content"
+                               android:layout_height="wrap_content"
+                               android:layout_marginBottom="1dp"
+                               android:text="2 slots left"
+                               style="@style/TripSlots" />
+                       </LinearLayout>
+                   </LinearLayout>
+               </LinearLayout>
+           </LinearLayout>
+
+
+           <LinearLayout
+               android:layout_width="match_parent"
+               android:layout_height="wrap_content"
+               android:layout_marginTop="8dp"
+               android:orientation="horizontal">
+
+
+               <!-- 7. Trip #7 -->
+               <LinearLayout
+                   android:layout_width="0dp"
+                   android:layout_height="wrap_content"
+                   android:layout_weight="1"
+                   android:layout_marginEnd="4dp"
+                   android:background="@drawable/bg_neo_card"
+                   android:orientation="vertical"
+                   android:paddingLeft="2dp"
+                   android:paddingTop="2dp"
+                   android:paddingRight="5dp"
+                   android:paddingBottom="5dp">
+
+
+                   <FrameLayout
+                       android:layout_width="match_parent"
+                       android:layout_height="78dp">
+
+
+                       <com.google.android.material.imageview.ShapeableImageView
+                           android:layout_width="match_parent"
+                           android:layout_height="match_parent"
+                           android:contentDescription="Trip #7"
+                           app:srcCompat="@drawable/trip_7"
+                           style="@style/TripImage" />
+
+
+                       <TextView
+                           android:layout_width="wrap_content"
+                           android:layout_height="wrap_content"
+                           android:layout_gravity="top|start"
+                           android:layout_margin="6dp"
+                           android:text="4D 3N"
+                           style="@style/TripChip.Blue" />
+
+
+                       <TextView
+                           android:layout_width="wrap_content"
+                           android:layout_height="wrap_content"
+                           android:layout_gravity="top|end"
+                           android:layout_margin="6dp"
+                           android:text="4.8"
+                           style="@style/TripChip.Green" />
+                   </FrameLayout>
+
+
+                   <LinearLayout
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       style="@style/TripInfo">
+
+
+                       <TextView
+                           android:layout_width="match_parent"
+                           android:layout_height="wrap_content"
+                           android:text="TRIP #7"
+                           style="@style/TripTitle" />
+
+
+                       <TextView
+                           android:layout_width="match_parent"
+                           android:layout_height="wrap_content"
+                           android:layout_marginTop="3dp"
+                           android:text="LOCATION"
+                           style="@style/TripLocation" />
+
+
+                       <LinearLayout
+                           android:layout_width="match_parent"
+                           android:layout_height="wrap_content"
+                           android:layout_marginTop="4dp"
+                           android:gravity="bottom"
+                           android:orientation="horizontal">
+
+
+                           <TextView
+                               android:layout_width="wrap_content"
+                               android:layout_height="wrap_content"
+                               android:text="P00,000"
+                               style="@style/TripPrice" />
+
+
+                           <TextView
+                               android:layout_width="wrap_content"
+                               android:layout_height="wrap_content"
+                               android:layout_marginStart="6dp"
+                               android:layout_marginBottom="1dp"
+                               android:text="/ PERSON"
+                               style="@style/TripPerPerson" />
+
+
+                           <Space
+                               android:layout_width="0dp"
+                               android:layout_height="0dp"
+                               android:layout_weight="1" />
+                       </LinearLayout>
+                   </LinearLayout>
+               </LinearLayout>
+
+
+               <!-- 8. Trip #8 -->
+               <LinearLayout
+                   android:layout_width="0dp"
+                   android:layout_height="wrap_content"
+                   android:layout_weight="1"
+                   android:layout_marginStart="4dp"
+                   android:background="@drawable/bg_neo_card"
+                   android:orientation="vertical"
+                   android:paddingLeft="2dp"
+                   android:paddingTop="2dp"
+                   android:paddingRight="5dp"
+                   android:paddingBottom="5dp">
+
+
+                   <FrameLayout
+                       android:layout_width="match_parent"
+                       android:layout_height="78dp">
+
+
+                       <com.google.android.material.imageview.ShapeableImageView
+                           android:layout_width="match_parent"
+                           android:layout_height="match_parent"
+                           android:contentDescription="Trip #8"
+                           app:srcCompat="@drawable/trip_8"
+                           style="@style/TripImage" />
+
+
+                       <TextView
+                           android:layout_width="wrap_content"
+                           android:layout_height="wrap_content"
+                           android:layout_gravity="top|start"
+                           android:layout_margin="6dp"
+                           android:text="3D 2N"
+                           style="@style/TripChip.Blue" />
+
+
+                       <TextView
+                           android:layout_width="wrap_content"
+                           android:layout_height="wrap_content"
+                           android:layout_gravity="top|end"
+                           android:layout_margin="6dp"
+                           android:text="4.6"
+                           style="@style/TripChip.Green" />
+                   </FrameLayout>
+
+
+                   <LinearLayout
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       style="@style/TripInfo">
+
+
+                       <TextView
+                           android:layout_width="match_parent"
+                           android:layout_height="wrap_content"
+                           android:text="TRIP #8"
+                           style="@style/TripTitle" />
+
+
+                       <TextView
+                           android:layout_width="match_parent"
+                           android:layout_height="wrap_content"
+                           android:layout_marginTop="3dp"
+                           android:text="LOCATION"
+                           style="@style/TripLocation" />
+
+
+                       <LinearLayout
+                           android:layout_width="match_parent"
+                           android:layout_height="wrap_content"
+                           android:layout_marginTop="4dp"
+                           android:gravity="bottom"
+                           android:orientation="horizontal">
+
+
+                           <TextView
+                               android:layout_width="wrap_content"
+                               android:layout_height="wrap_content"
+                               android:text="P00,000"
+                               style="@style/TripPrice" />
+
+
+                           <TextView
+                               android:layout_width="wrap_content"
+                               android:layout_height="wrap_content"
+                               android:layout_marginStart="6dp"
+                               android:layout_marginBottom="1dp"
+                               android:text="/ PERSON"
+                               style="@style/TripPerPerson" />
+
+
+                           <Space
+                               android:layout_width="0dp"
+                               android:layout_height="0dp"
+                               android:layout_weight="1" />
+                       </LinearLayout>
+                   </LinearLayout>
+               </LinearLayout>
+           </LinearLayout>
+
+
+           <LinearLayout
+               android:layout_width="match_parent"
+               android:layout_height="wrap_content"
+               android:layout_marginTop="8dp"
+               android:orientation="horizontal">
+
+
+               <!-- 9. Trip #9 -->
+               <LinearLayout
+                   android:layout_width="0dp"
+                   android:layout_height="wrap_content"
+                   android:layout_weight="1"
+                   android:layout_marginEnd="4dp"
+                   android:background="@drawable/bg_neo_card"
+                   android:orientation="vertical"
+                   android:paddingLeft="2dp"
+                   android:paddingTop="2dp"
+                   android:paddingRight="5dp"
+                   android:paddingBottom="5dp">
+
+
+                   <FrameLayout
+                       android:layout_width="match_parent"
+                       android:layout_height="78dp">
+
+
+                       <com.google.android.material.imageview.ShapeableImageView
+                           android:layout_width="match_parent"
+                           android:layout_height="match_parent"
+                           android:contentDescription="Trip #9"
+                           app:srcCompat="@drawable/trip_9"
+                           style="@style/TripImage" />
+
+
+                       <TextView
+                           android:layout_width="wrap_content"
+                           android:layout_height="wrap_content"
+                           android:layout_gravity="top|start"
+                           android:layout_margin="6dp"
+                           android:text="3D 2N"
+                           style="@style/TripChip.Blue" />
+
+
+                       <TextView
+                           android:layout_width="wrap_content"
+                           android:layout_height="wrap_content"
+                           android:layout_gravity="top|end"
+                           android:layout_margin="6dp"
+                           android:text="4.5"
+                           style="@style/TripChip.Green" />
+                   </FrameLayout>
+
+
+                   <LinearLayout
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       style="@style/TripInfo">
+
+
+                       <TextView
+                           android:layout_width="match_parent"
+                           android:layout_height="wrap_content"
+                           android:text="TRIP #9"
+                           style="@style/TripTitle" />
+
+
+                       <TextView
+                           android:layout_width="match_parent"
+                           android:layout_height="wrap_content"
+                           android:layout_marginTop="3dp"
+                           android:text="LOCATION"
+                           style="@style/TripLocation" />
+
+
+                       <LinearLayout
+                           android:layout_width="match_parent"
+                           android:layout_height="wrap_content"
+                           android:layout_marginTop="4dp"
+                           android:gravity="bottom"
+                           android:orientation="horizontal">
+
+
+                           <TextView
+                               android:layout_width="wrap_content"
+                               android:layout_height="wrap_content"
+                               android:text="P00,000"
+                               style="@style/TripPrice" />
+
+
+                           <TextView
+                               android:layout_width="wrap_content"
+                               android:layout_height="wrap_content"
+                               android:layout_marginStart="6dp"
+                               android:layout_marginBottom="1dp"
+                               android:text="/ PERSON"
+                               style="@style/TripPerPerson" />
+
+
+                           <Space
+                               android:layout_width="0dp"
+                               android:layout_height="0dp"
+                               android:layout_weight="1" />
+
+
+                           <TextView
+                               android:layout_width="wrap_content"
+                               android:layout_height="wrap_content"
+                               android:layout_marginBottom="1dp"
+                               android:text="4 slots left"
+                               style="@style/TripSlots" />
+                       </LinearLayout>
+                   </LinearLayout>
+               </LinearLayout>
+
+
+               <!-- filler card -->
+               <Space
+                   android:layout_width="0dp"
+                   android:layout_height="0dp"
+                   android:layout_weight="1" />
+           </LinearLayout>
+
+
+       </LinearLayout>
+   </ScrollView>
+
+
+   <!-- Navigation Bar  -->
+   <LinearLayout
+       android:id="@+id/bottomNav"
+       android:layout_width="0dp"
+       android:layout_height="wrap_content"
+       android:background="#FFFFFF"
+       android:elevation="8dp"
+       android:orientation="horizontal"
+       app:layout_constraintBottom_toBottomOf="parent"
+       app:layout_constraintStart_toStartOf="parent"
+       app:layout_constraintEnd_toEndOf="parent">
+
+
+       <LinearLayout
+           android:id="@+id/navHome"
+           android:layout_width="0dp"
+           android:layout_height="wrap_content"
+           android:layout_weight="1"
+           android:clickable="true"
+           android:focusable="true"
+           android:gravity="center_horizontal"
+           android:orientation="vertical"
+           android:paddingTop="8dp"
+           android:paddingBottom="6dp">
+
+
+           <!-- res/drawable/ic_nav_home.png -->
+           <ImageView
+               android:layout_width="28dp"
+               android:layout_height="28dp"
+               android:contentDescription="HOME"
+               app:srcCompat="@drawable/ic_nav_home"
+               app:tint="#9E9E9E" />
+
+
+           <TextView
+               android:layout_width="wrap_content"
+               android:layout_height="wrap_content"
+               android:layout_marginTop="2dp"
+               android:text="HOME"
+               style="@style/NavLabel" />
+
+
+           <View
+               android:layout_width="5dp"
+               android:layout_height="5dp"
+               android:layout_marginTop="2dp"
+               android:background="@drawable/bg_dot_blue"
+               android:visibility="invisible" />
+       </LinearLayout>
+
+
+       <LinearLayout
+           android:id="@+id/navBookings"
+           android:layout_width="0dp"
+           android:layout_height="wrap_content"
+           android:layout_weight="1"
+           android:clickable="true"
+           android:focusable="true"
+           android:gravity="center_horizontal"
+           android:orientation="vertical"
+           android:paddingTop="8dp"
+           android:paddingBottom="6dp">
+
+
+           <!-- res/drawable/ic_nav_bookings.png -->
+           <ImageView
+               android:layout_width="28dp"
+               android:layout_height="28dp"
+               android:contentDescription="MY BOOKINGS"
+               app:srcCompat="@drawable/ic_nav_bookings"
+               app:tint="#9E9E9E" />
+
+
+           <TextView
+               android:layout_width="wrap_content"
+               android:layout_height="wrap_content"
+               android:layout_marginTop="2dp"
+               android:text="MY BOOKINGS"
+               style="@style/NavLabel" />
+
+
+           <View
+               android:layout_width="5dp"
+               android:layout_height="5dp"
+               android:layout_marginTop="2dp"
+               android:background="@drawable/bg_dot_blue"
+               android:visibility="invisible" />
+       </LinearLayout>
+
+
+       <LinearLayout
+           android:id="@+id/navTrips"
+           android:layout_width="0dp"
+           android:layout_height="wrap_content"
+           android:layout_weight="1"
+           android:clickable="true"
+           android:focusable="true"
+           android:gravity="center_horizontal"
+           android:orientation="vertical"
+           android:paddingTop="8dp"
+           android:paddingBottom="6dp">
+
+
+           <!-- res/drawable/ic_nav_trips.png -->
+           <ImageView
+               android:layout_width="28dp"
+               android:layout_height="28dp"
+               android:contentDescription="TRIPS"
+               app:srcCompat="@drawable/ic_nav_trips" />
+
+
+           <TextView
+               android:layout_width="wrap_content"
+               android:layout_height="wrap_content"
+               android:layout_marginTop="2dp"
+               android:text="TRIPS"
+               style="@style/NavLabel.Selected" />
+
+
+           <View
+               android:layout_width="5dp"
+               android:layout_height="5dp"
+               android:layout_marginTop="2dp"
+               android:background="@drawable/bg_dot_blue"
+               android:visibility="visible" />
+       </LinearLayout>
+
+
+       <LinearLayout
+           android:id="@+id/navProfile"
+           android:layout_width="0dp"
+           android:layout_height="wrap_content"
+           android:layout_weight="1"
+           android:clickable="true"
+           android:focusable="true"
+           android:gravity="center_horizontal"
+           android:orientation="vertical"
+           android:paddingTop="8dp"
+           android:paddingBottom="6dp">
+
+
+           <!-- res/drawable/ic_nav_profile.png -->
+           <ImageView
+               android:layout_width="28dp"
+               android:layout_height="28dp"
+               android:contentDescription="PROFILE"
+               app:srcCompat="@drawable/ic_nav_profile"
+               app:tint="#9E9E9E" />
+
+
+           <TextView
+               android:layout_width="wrap_content"
+               android:layout_height="wrap_content"
+               android:layout_marginTop="2dp"
+               android:text="PROFILE"
+               style="@style/NavLabel" />
+
+
+           <View
+               android:layout_width="5dp"
+               android:layout_height="5dp"
+               android:layout_marginTop="2dp"
+               android:background="@drawable/bg_dot_blue"
+               android:visibility="invisible" />
+       </LinearLayout>
+
+
+   </LinearLayout>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
+
