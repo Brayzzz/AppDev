@@ -1,0 +1,1360 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+   xmlns:app="http://schemas.android.com/apk/res-auto"
+   android:layout_width="match_parent"
+   android:layout_height="match_parent"
+   app:cardBackgroundColor="#65D0F4"
+   app:cardCornerRadius="28dp"
+   app:cardElevation="0dp"
+   app:strokeColor="#2373F4"
+   app:strokeWidth="3dp">
+
+
+   <LinearLayout
+       android:layout_width="match_parent"
+       android:layout_height="match_parent"
+       android:orientation="vertical"
+       android:paddingStart="16dp"
+       android:paddingTop="20dp"
+       android:paddingEnd="16dp"
+       android:paddingBottom="16dp">
+
+
+       <TextView
+           android:layout_width="match_parent"
+           android:layout_height="wrap_content"
+           android:fontFamily="@font/heavitas"
+           android:gravity="center"
+           android:text="PRIVACY POLICY"
+           android:textColor="#000000"
+           android:textSize="16sp" />
+
+
+       <!-- Scrollable content box -->
+       <com.google.android.material.card.MaterialCardView
+           android:layout_width="match_parent"
+           android:layout_height="0dp"
+           android:layout_marginTop="12dp"
+           android:layout_weight="1"
+           app:cardBackgroundColor="#FFFFFF"
+           app:cardCornerRadius="12dp"
+           app:cardElevation="0dp"
+           app:strokeColor="#000000"
+           app:strokeWidth="1.5dp">
+
+
+           <ScrollView
+               android:layout_width="match_parent"
+               android:layout_height="match_parent"
+               android:fadeScrollbars="false"
+               android:scrollbars="vertical">
+
+
+               <LinearLayout
+                   android:layout_width="match_parent"
+                   android:layout_height="wrap_content"
+                   android:orientation="vertical"
+                   android:padding="14dp">
+
+
+                   <TextView
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginTop="0dp"
+                       android:fontFamily="@font/garet"
+                       android:lineSpacingExtra="2dp"
+                       android:text="This Privacy Policy explains how Trippin’ collects, uses, stores, and protects your personal information when you use our travel adventure booking application."
+                       android:textColor="#000000"
+                       android:textSize="13sp" />
+                   <TextView
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginTop="6dp"
+                       android:fontFamily="@font/garet"
+                       android:lineSpacingExtra="2dp"
+                       android:text="We value your privacy and are committed to protecting your personal information in accordance with the Philippine Data Privacy Act of 2012 (Republic Act No. 10173) and its implementing rules and regulations."
+                       android:textColor="#000000"
+                       android:textSize="13sp" />
+                   <TextView
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginTop="14dp"
+                       android:fontFamily="@font/heavitas"
+                       android:text="1. Information We Collect"
+                       android:textColor="#000000"
+                       android:textSize="11sp" />
+                   <TextView
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginTop="6dp"
+                       android:fontFamily="@font/garet"
+                       android:lineSpacingExtra="2dp"
+                       android:text="When you create an account, browse travel packages, or make a booking, Trippin’ may collect the following information:"
+                       android:textColor="#000000"
+                       android:textSize="13sp" />
+                   <LinearLayout
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginStart="6dp"
+                       android:layout_marginTop="4dp"
+                       android:orientation="horizontal">
+
+
+                       <TextView
+                           android:layout_width="wrap_content"
+                           android:layout_height="wrap_content"
+                           android:fontFamily="@font/garet"
+                           android:text="•"
+                           android:textColor="#000000"
+                           android:textSize="13sp" />
+
+
+                       <TextView
+                           android:layout_width="0dp"
+                           android:layout_height="wrap_content"
+                           android:layout_marginStart="8dp"
+                           android:layout_weight="1"
+                           android:fontFamily="@font/garet"
+                           android:lineSpacingExtra="2dp"
+                           android:text="Personal Information: Full name, birthday, email address, and contact number."
+                           android:textColor="#000000"
+                           android:textSize="13sp" />
+                   </LinearLayout>
+                   <LinearLayout
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginStart="6dp"
+                       android:layout_marginTop="4dp"
+                       android:orientation="horizontal">
+
+
+                       <TextView
+                           android:layout_width="wrap_content"
+                           android:layout_height="wrap_content"
+                           android:fontFamily="@font/garet"
+                           android:text="•"
+                           android:textColor="#000000"
+                           android:textSize="13sp" />
+
+
+                       <TextView
+                           android:layout_width="0dp"
+                           android:layout_height="wrap_content"
+                           android:layout_marginStart="8dp"
+                           android:layout_weight="1"
+                           android:fontFamily="@font/garet"
+                           android:lineSpacingExtra="2dp"
+                           android:text="Account Information: Username, password credentials, and account details."
+                           android:textColor="#000000"
+                           android:textSize="13sp" />
+                   </LinearLayout>
+                   <LinearLayout
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginStart="6dp"
+                       android:layout_marginTop="4dp"
+                       android:orientation="horizontal">
+
+
+                       <TextView
+                           android:layout_width="wrap_content"
+                           android:layout_height="wrap_content"
+                           android:fontFamily="@font/garet"
+                           android:text="•"
+                           android:textColor="#000000"
+                           android:textSize="13sp" />
+
+
+                       <TextView
+                           android:layout_width="0dp"
+                           android:layout_height="wrap_content"
+                           android:layout_marginStart="8dp"
+                           android:layout_weight="1"
+                           android:fontFamily="@font/garet"
+                           android:lineSpacingExtra="2dp"
+                           android:text="Booking Information: Selected travel packages, booking dates, number of participants, and booking reference codes."
+                           android:textColor="#000000"
+                           android:textSize="13sp" />
+                   </LinearLayout>
+                   <LinearLayout
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginStart="6dp"
+                       android:layout_marginTop="4dp"
+                       android:orientation="horizontal">
+
+
+                       <TextView
+                           android:layout_width="wrap_content"
+                           android:layout_height="wrap_content"
+                           android:fontFamily="@font/garet"
+                           android:text="•"
+                           android:textColor="#000000"
+                           android:textSize="13sp" />
+
+
+                       <TextView
+                           android:layout_width="0dp"
+                           android:layout_height="wrap_content"
+                           android:layout_marginStart="8dp"
+                           android:layout_weight="1"
+                           android:fontFamily="@font/garet"
+                           android:lineSpacingExtra="2dp"
+                           android:text="Payment Information: Payment method, transaction reference, and payment confirmation details. We do not intend to store complete payment card credentials."
+                           android:textColor="#000000"
+                           android:textSize="13sp" />
+                   </LinearLayout>
+                   <LinearLayout
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginStart="6dp"
+                       android:layout_marginTop="4dp"
+                       android:orientation="horizontal">
+
+
+                       <TextView
+                           android:layout_width="wrap_content"
+                           android:layout_height="wrap_content"
+                           android:fontFamily="@font/garet"
+                           android:text="•"
+                           android:textColor="#000000"
+                           android:textSize="13sp" />
+
+
+                       <TextView
+                           android:layout_width="0dp"
+                           android:layout_height="wrap_content"
+                           android:layout_marginStart="8dp"
+                           android:layout_weight="1"
+                           android:fontFamily="@font/garet"
+                           android:lineSpacingExtra="2dp"
+                           android:text="Travel Information: Special requests, accommodation preferences, and relevant information needed to coordinate your trip."
+                           android:textColor="#000000"
+                           android:textSize="13sp" />
+                   </LinearLayout>
+                   <LinearLayout
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginStart="6dp"
+                       android:layout_marginTop="4dp"
+                       android:orientation="horizontal">
+
+
+                       <TextView
+                           android:layout_width="wrap_content"
+                           android:layout_height="wrap_content"
+                           android:fontFamily="@font/garet"
+                           android:text="•"
+                           android:textColor="#000000"
+                           android:textSize="13sp" />
+
+
+                       <TextView
+                           android:layout_width="0dp"
+                           android:layout_height="wrap_content"
+                           android:layout_marginStart="8dp"
+                           android:layout_weight="1"
+                           android:fontFamily="@font/garet"
+                           android:lineSpacingExtra="2dp"
+                           android:text="Photos and Media: Profile pictures and trip photos that users voluntarily upload."
+                           android:textColor="#000000"
+                           android:textSize="13sp" />
+                   </LinearLayout>
+                   <TextView
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginTop="14dp"
+                       android:fontFamily="@font/heavitas"
+                       android:text="2. How We Use Your Information"
+                       android:textColor="#000000"
+                       android:textSize="11sp" />
+                   <TextView
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginTop="6dp"
+                       android:fontFamily="@font/garet"
+                       android:lineSpacingExtra="2dp"
+                       android:text="We collect and use your information for the following purposes:"
+                       android:textColor="#000000"
+                       android:textSize="13sp" />
+                   <LinearLayout
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginStart="6dp"
+                       android:layout_marginTop="4dp"
+                       android:orientation="horizontal">
+
+
+                       <TextView
+                           android:layout_width="wrap_content"
+                           android:layout_height="wrap_content"
+                           android:fontFamily="@font/garet"
+                           android:text="•"
+                           android:textColor="#000000"
+                           android:textSize="13sp" />
+
+
+                       <TextView
+                           android:layout_width="0dp"
+                           android:layout_height="wrap_content"
+                           android:layout_marginStart="8dp"
+                           android:layout_weight="1"
+                           android:fontFamily="@font/garet"
+                           android:lineSpacingExtra="2dp"
+                           android:text="To create and manage your Trippin’ account."
+                           android:textColor="#000000"
+                           android:textSize="13sp" />
+                   </LinearLayout>
+                   <LinearLayout
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginStart="6dp"
+                       android:layout_marginTop="4dp"
+                       android:orientation="horizontal">
+
+
+                       <TextView
+                           android:layout_width="wrap_content"
+                           android:layout_height="wrap_content"
+                           android:fontFamily="@font/garet"
+                           android:text="•"
+                           android:textColor="#000000"
+                           android:textSize="13sp" />
+
+
+                       <TextView
+                           android:layout_width="0dp"
+                           android:layout_height="wrap_content"
+                           android:layout_marginStart="8dp"
+                           android:layout_weight="1"
+                           android:fontFamily="@font/garet"
+                           android:lineSpacingExtra="2dp"
+                           android:text="To process and confirm travel bookings."
+                           android:textColor="#000000"
+                           android:textSize="13sp" />
+                   </LinearLayout>
+                   <LinearLayout
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginStart="6dp"
+                       android:layout_marginTop="4dp"
+                       android:orientation="horizontal">
+
+
+                       <TextView
+                           android:layout_width="wrap_content"
+                           android:layout_height="wrap_content"
+                           android:fontFamily="@font/garet"
+                           android:text="•"
+                           android:textColor="#000000"
+                           android:textSize="13sp" />
+
+
+                       <TextView
+                           android:layout_width="0dp"
+                           android:layout_height="wrap_content"
+                           android:layout_marginStart="8dp"
+                           android:layout_weight="1"
+                           android:fontFamily="@font/garet"
+                           android:lineSpacingExtra="2dp"
+                           android:text="To communicate booking confirmations, reminders, and itinerary updates."
+                           android:textColor="#000000"
+                           android:textSize="13sp" />
+                   </LinearLayout>
+                   <LinearLayout
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginStart="6dp"
+                       android:layout_marginTop="4dp"
+                       android:orientation="horizontal">
+
+
+                       <TextView
+                           android:layout_width="wrap_content"
+                           android:layout_height="wrap_content"
+                           android:fontFamily="@font/garet"
+                           android:text="•"
+                           android:textColor="#000000"
+                           android:textSize="13sp" />
+
+
+                       <TextView
+                           android:layout_width="0dp"
+                           android:layout_height="wrap_content"
+                           android:layout_marginStart="8dp"
+                           android:layout_weight="1"
+                           android:fontFamily="@font/garet"
+                           android:lineSpacingExtra="2dp"
+                           android:text="To coordinate reservations with partner hotels and tour operators."
+                           android:textColor="#000000"
+                           android:textSize="13sp" />
+                   </LinearLayout>
+                   <LinearLayout
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginStart="6dp"
+                       android:layout_marginTop="4dp"
+                       android:orientation="horizontal">
+
+
+                       <TextView
+                           android:layout_width="wrap_content"
+                           android:layout_height="wrap_content"
+                           android:fontFamily="@font/garet"
+                           android:text="•"
+                           android:textColor="#000000"
+                           android:textSize="13sp" />
+
+
+                       <TextView
+                           android:layout_width="0dp"
+                           android:layout_height="wrap_content"
+                           android:layout_marginStart="8dp"
+                           android:layout_weight="1"
+                           android:fontFamily="@font/garet"
+                           android:lineSpacingExtra="2dp"
+                           android:text="To verify payments and transaction records."
+                           android:textColor="#000000"
+                           android:textSize="13sp" />
+                   </LinearLayout>
+                   <LinearLayout
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginStart="6dp"
+                       android:layout_marginTop="4dp"
+                       android:orientation="horizontal">
+
+
+                       <TextView
+                           android:layout_width="wrap_content"
+                           android:layout_height="wrap_content"
+                           android:fontFamily="@font/garet"
+                           android:text="•"
+                           android:textColor="#000000"
+                           android:textSize="13sp" />
+
+
+                       <TextView
+                           android:layout_width="0dp"
+                           android:layout_height="wrap_content"
+                           android:layout_marginStart="8dp"
+                           android:layout_weight="1"
+                           android:fontFamily="@font/garet"
+                           android:lineSpacingExtra="2dp"
+                           android:text="To provide customer support and respond to inquiries."
+                           android:textColor="#000000"
+                           android:textSize="13sp" />
+                   </LinearLayout>
+                   <LinearLayout
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginStart="6dp"
+                       android:layout_marginTop="4dp"
+                       android:orientation="horizontal">
+
+
+                       <TextView
+                           android:layout_width="wrap_content"
+                           android:layout_height="wrap_content"
+                           android:fontFamily="@font/garet"
+                           android:text="•"
+                           android:textColor="#000000"
+                           android:textSize="13sp" />
+
+
+                       <TextView
+                           android:layout_width="0dp"
+                           android:layout_height="wrap_content"
+                           android:layout_marginStart="8dp"
+                           android:layout_weight="1"
+                           android:fontFamily="@font/garet"
+                           android:lineSpacingExtra="2dp"
+                           android:text="To improve the application’s features and overall user experience."
+                           android:textColor="#000000"
+                           android:textSize="13sp" />
+                   </LinearLayout>
+                   <LinearLayout
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginStart="6dp"
+                       android:layout_marginTop="4dp"
+                       android:orientation="horizontal">
+
+
+                       <TextView
+                           android:layout_width="wrap_content"
+                           android:layout_height="wrap_content"
+                           android:fontFamily="@font/garet"
+                           android:text="•"
+                           android:textColor="#000000"
+                           android:textSize="13sp" />
+
+
+                       <TextView
+                           android:layout_width="0dp"
+                           android:layout_height="wrap_content"
+                           android:layout_marginStart="8dp"
+                           android:layout_weight="1"
+                           android:fontFamily="@font/garet"
+                           android:lineSpacingExtra="2dp"
+                           android:text="To maintain platform security and prevent fraudulent activities."
+                           android:textColor="#000000"
+                           android:textSize="13sp" />
+                   </LinearLayout>
+                   <TextView
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginTop="14dp"
+                       android:fontFamily="@font/heavitas"
+                       android:text="3. How We Share Your Information"
+                       android:textColor="#000000"
+                       android:textSize="11sp" />
+                   <TextView
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginTop="6dp"
+                       android:fontFamily="@font/garet"
+                       android:lineSpacingExtra="2dp"
+                       android:text="Trippin’ does not sell your personal information to third parties."
+                       android:textColor="#000000"
+                       android:textSize="13sp" />
+                   <TextView
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginTop="6dp"
+                       android:fontFamily="@font/garet"
+                       android:lineSpacingExtra="2dp"
+                       android:text="However, certain information may be shared with authorized service providers when necessary to deliver the services you request, including:"
+                       android:textColor="#000000"
+                       android:textSize="13sp" />
+                   <LinearLayout
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginStart="6dp"
+                       android:layout_marginTop="4dp"
+                       android:orientation="horizontal">
+
+
+                       <TextView
+                           android:layout_width="wrap_content"
+                           android:layout_height="wrap_content"
+                           android:fontFamily="@font/garet"
+                           android:text="•"
+                           android:textColor="#000000"
+                           android:textSize="13sp" />
+
+
+                       <TextView
+                           android:layout_width="0dp"
+                           android:layout_height="wrap_content"
+                           android:layout_marginStart="8dp"
+                           android:layout_weight="1"
+                           android:fontFamily="@font/garet"
+                           android:lineSpacingExtra="2dp"
+                           android:text="Hotels and Accommodation Partners: To process room reservations."
+                           android:textColor="#000000"
+                           android:textSize="13sp" />
+                   </LinearLayout>
+                   <LinearLayout
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginStart="6dp"
+                       android:layout_marginTop="4dp"
+                       android:orientation="horizontal">
+
+
+                       <TextView
+                           android:layout_width="wrap_content"
+                           android:layout_height="wrap_content"
+                           android:fontFamily="@font/garet"
+                           android:text="•"
+                           android:textColor="#000000"
+                           android:textSize="13sp" />
+
+
+                       <TextView
+                           android:layout_width="0dp"
+                           android:layout_height="wrap_content"
+                           android:layout_marginStart="8dp"
+                           android:layout_weight="1"
+                           android:fontFamily="@font/garet"
+                           android:lineSpacingExtra="2dp"
+                           android:text="Tour Operators and Travel Guides: To coordinate your travel activities and bookings."
+                           android:textColor="#000000"
+                           android:textSize="13sp" />
+                   </LinearLayout>
+                   <LinearLayout
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginStart="6dp"
+                       android:layout_marginTop="4dp"
+                       android:orientation="horizontal">
+
+
+                       <TextView
+                           android:layout_width="wrap_content"
+                           android:layout_height="wrap_content"
+                           android:fontFamily="@font/garet"
+                           android:text="•"
+                           android:textColor="#000000"
+                           android:textSize="13sp" />
+
+
+                       <TextView
+                           android:layout_width="0dp"
+                           android:layout_height="wrap_content"
+                           android:layout_marginStart="8dp"
+                           android:layout_weight="1"
+                           android:fontFamily="@font/garet"
+                           android:lineSpacingExtra="2dp"
+                           android:text="Payment Service Providers: To verify and process transactions."
+                           android:textColor="#000000"
+                           android:textSize="13sp" />
+                   </LinearLayout>
+                   <LinearLayout
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginStart="6dp"
+                       android:layout_marginTop="4dp"
+                       android:orientation="horizontal">
+
+
+                       <TextView
+                           android:layout_width="wrap_content"
+                           android:layout_height="wrap_content"
+                           android:fontFamily="@font/garet"
+                           android:text="•"
+                           android:textColor="#000000"
+                           android:textSize="13sp" />
+
+
+                       <TextView
+                           android:layout_width="0dp"
+                           android:layout_height="wrap_content"
+                           android:layout_marginStart="8dp"
+                           android:layout_weight="1"
+                           android:fontFamily="@font/garet"
+                           android:lineSpacingExtra="2dp"
+                           android:text="Customer Support Providers: To address booking concerns and user requests."
+                           android:textColor="#000000"
+                           android:textSize="13sp" />
+                   </LinearLayout>
+                   <TextView
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginTop="6dp"
+                       android:fontFamily="@font/garet"
+                       android:lineSpacingExtra="2dp"
+                       android:text="Only information necessary for the relevant service should be shared, subject to appropriate privacy and security safeguards."
+                       android:textColor="#000000"
+                       android:textSize="13sp" />
+                   <TextView
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginTop="14dp"
+                       android:fontFamily="@font/heavitas"
+                       android:text="4. Data Storage and Security"
+                       android:textColor="#000000"
+                       android:textSize="11sp" />
+                   <TextView
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginTop="6dp"
+                       android:fontFamily="@font/garet"
+                       android:lineSpacingExtra="2dp"
+                       android:text="Trippin’ takes reasonable organizational, physical, and technical measures to protect your personal information against unauthorized access, alteration, disclosure, loss, or misuse."
+                       android:textColor="#000000"
+                       android:textSize="13sp" />
+                   <TextView
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginTop="6dp"
+                       android:fontFamily="@font/garet"
+                       android:lineSpacingExtra="2dp"
+                       android:text="These measures may include:"
+                       android:textColor="#000000"
+                       android:textSize="13sp" />
+                   <LinearLayout
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginStart="6dp"
+                       android:layout_marginTop="4dp"
+                       android:orientation="horizontal">
+
+
+                       <TextView
+                           android:layout_width="wrap_content"
+                           android:layout_height="wrap_content"
+                           android:fontFamily="@font/garet"
+                           android:text="•"
+                           android:textColor="#000000"
+                           android:textSize="13sp" />
+
+
+                       <TextView
+                           android:layout_width="0dp"
+                           android:layout_height="wrap_content"
+                           android:layout_marginStart="8dp"
+                           android:layout_weight="1"
+                           android:fontFamily="@font/garet"
+                           android:lineSpacingExtra="2dp"
+                           android:text="Secure account authentication."
+                           android:textColor="#000000"
+                           android:textSize="13sp" />
+                   </LinearLayout>
+                   <LinearLayout
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginStart="6dp"
+                       android:layout_marginTop="4dp"
+                       android:orientation="horizontal">
+
+
+                       <TextView
+                           android:layout_width="wrap_content"
+                           android:layout_height="wrap_content"
+                           android:fontFamily="@font/garet"
+                           android:text="•"
+                           android:textColor="#000000"
+                           android:textSize="13sp" />
+
+
+                       <TextView
+                           android:layout_width="0dp"
+                           android:layout_height="wrap_content"
+                           android:layout_marginStart="8dp"
+                           android:layout_weight="1"
+                           android:fontFamily="@font/garet"
+                           android:lineSpacingExtra="2dp"
+                           android:text="Password protection and encryption where appropriate."
+                           android:textColor="#000000"
+                           android:textSize="13sp" />
+                   </LinearLayout>
+                   <LinearLayout
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginStart="6dp"
+                       android:layout_marginTop="4dp"
+                       android:orientation="horizontal">
+
+
+                       <TextView
+                           android:layout_width="wrap_content"
+                           android:layout_height="wrap_content"
+                           android:fontFamily="@font/garet"
+                           android:text="•"
+                           android:textColor="#000000"
+                           android:textSize="13sp" />
+
+
+                       <TextView
+                           android:layout_width="0dp"
+                           android:layout_height="wrap_content"
+                           android:layout_marginStart="8dp"
+                           android:layout_weight="1"
+                           android:fontFamily="@font/garet"
+                           android:lineSpacingExtra="2dp"
+                           android:text="Restricted access to personal information."
+                           android:textColor="#000000"
+                           android:textSize="13sp" />
+                   </LinearLayout>
+                   <LinearLayout
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginStart="6dp"
+                       android:layout_marginTop="4dp"
+                       android:orientation="horizontal">
+
+
+                       <TextView
+                           android:layout_width="wrap_content"
+                           android:layout_height="wrap_content"
+                           android:fontFamily="@font/garet"
+                           android:text="•"
+                           android:textColor="#000000"
+                           android:textSize="13sp" />
+
+
+                       <TextView
+                           android:layout_width="0dp"
+                           android:layout_height="wrap_content"
+                           android:layout_marginStart="8dp"
+                           android:layout_weight="1"
+                           android:fontFamily="@font/garet"
+                           android:lineSpacingExtra="2dp"
+                           android:text="Secure storage of booking and transaction records."
+                           android:textColor="#000000"
+                           android:textSize="13sp" />
+                   </LinearLayout>
+                   <LinearLayout
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginStart="6dp"
+                       android:layout_marginTop="4dp"
+                       android:orientation="horizontal">
+
+
+                       <TextView
+                           android:layout_width="wrap_content"
+                           android:layout_height="wrap_content"
+                           android:fontFamily="@font/garet"
+                           android:text="•"
+                           android:textColor="#000000"
+                           android:textSize="13sp" />
+
+
+                       <TextView
+                           android:layout_width="0dp"
+                           android:layout_height="wrap_content"
+                           android:layout_marginStart="8dp"
+                           android:layout_weight="1"
+                           android:fontFamily="@font/garet"
+                           android:lineSpacingExtra="2dp"
+                           android:text="Regular review of data security practices."
+                           android:textColor="#000000"
+                           android:textSize="13sp" />
+                   </LinearLayout>
+                   <TextView
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginTop="6dp"
+                       android:fontFamily="@font/garet"
+                       android:lineSpacingExtra="2dp"
+                       android:text="Although we take steps to protect your information, no online platform can guarantee absolute security."
+                       android:textColor="#000000"
+                       android:textSize="13sp" />
+                   <TextView
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginTop="14dp"
+                       android:fontFamily="@font/heavitas"
+                       android:text="5. Data Retention and Disposal"
+                       android:textColor="#000000"
+                       android:textSize="11sp" />
+                   <TextView
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginTop="6dp"
+                       android:fontFamily="@font/garet"
+                       android:lineSpacingExtra="2dp"
+                       android:text="Trippin’ will retain personal information only for as long as necessary to fulfill the purposes for which it was collected, including booking management, customer support, business operations, and legal requirements."
+                       android:textColor="#000000"
+                       android:textSize="13sp" />
+                   <TextView
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginTop="6dp"
+                       android:fontFamily="@font/garet"
+                       android:lineSpacingExtra="2dp"
+                       android:text="When personal information is no longer needed, it will be securely deleted, destroyed, or anonymized, subject to applicable record-retention obligations."
+                       android:textColor="#000000"
+                       android:textSize="13sp" />
+                   <TextView
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginTop="14dp"
+                       android:fontFamily="@font/heavitas"
+                       android:text="6. Cookies and Application Usage"
+                       android:textColor="#000000"
+                       android:textSize="11sp" />
+                   <TextView
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginTop="6dp"
+                       android:fontFamily="@font/garet"
+                       android:lineSpacingExtra="2dp"
+                       android:text="Trippin’ may use cookies and similar technologies to improve application performance and user experience."
+                       android:textColor="#000000"
+                       android:textSize="13sp" />
+                   <TextView
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginTop="6dp"
+                       android:fontFamily="@font/garet"
+                       android:lineSpacingExtra="2dp"
+                       android:text="These technologies may be used to:"
+                       android:textColor="#000000"
+                       android:textSize="13sp" />
+                   <LinearLayout
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginStart="6dp"
+                       android:layout_marginTop="4dp"
+                       android:orientation="horizontal">
+
+
+                       <TextView
+                           android:layout_width="wrap_content"
+                           android:layout_height="wrap_content"
+                           android:fontFamily="@font/garet"
+                           android:text="•"
+                           android:textColor="#000000"
+                           android:textSize="13sp" />
+
+
+                       <TextView
+                           android:layout_width="0dp"
+                           android:layout_height="wrap_content"
+                           android:layout_marginStart="8dp"
+                           android:layout_weight="1"
+                           android:fontFamily="@font/garet"
+                           android:lineSpacingExtra="2dp"
+                           android:text="Remember user preferences and login sessions."
+                           android:textColor="#000000"
+                           android:textSize="13sp" />
+                   </LinearLayout>
+                   <LinearLayout
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginStart="6dp"
+                       android:layout_marginTop="4dp"
+                       android:orientation="horizontal">
+
+
+                       <TextView
+                           android:layout_width="wrap_content"
+                           android:layout_height="wrap_content"
+                           android:fontFamily="@font/garet"
+                           android:text="•"
+                           android:textColor="#000000"
+                           android:textSize="13sp" />
+
+
+                       <TextView
+                           android:layout_width="0dp"
+                           android:layout_height="wrap_content"
+                           android:layout_marginStart="8dp"
+                           android:layout_weight="1"
+                           android:fontFamily="@font/garet"
+                           android:lineSpacingExtra="2dp"
+                           android:text="Improve application navigation."
+                           android:textColor="#000000"
+                           android:textSize="13sp" />
+                   </LinearLayout>
+                   <LinearLayout
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginStart="6dp"
+                       android:layout_marginTop="4dp"
+                       android:orientation="horizontal">
+
+
+                       <TextView
+                           android:layout_width="wrap_content"
+                           android:layout_height="wrap_content"
+                           android:fontFamily="@font/garet"
+                           android:text="•"
+                           android:textColor="#000000"
+                           android:textSize="13sp" />
+
+
+                       <TextView
+                           android:layout_width="0dp"
+                           android:layout_height="wrap_content"
+                           android:layout_marginStart="8dp"
+                           android:layout_weight="1"
+                           android:fontFamily="@font/garet"
+                           android:lineSpacingExtra="2dp"
+                           android:text="Understand how users interact with the platform."
+                           android:textColor="#000000"
+                           android:textSize="13sp" />
+                   </LinearLayout>
+                   <LinearLayout
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginStart="6dp"
+                       android:layout_marginTop="4dp"
+                       android:orientation="horizontal">
+
+
+                       <TextView
+                           android:layout_width="wrap_content"
+                           android:layout_height="wrap_content"
+                           android:fontFamily="@font/garet"
+                           android:text="•"
+                           android:textColor="#000000"
+                           android:textSize="13sp" />
+
+
+                       <TextView
+                           android:layout_width="0dp"
+                           android:layout_height="wrap_content"
+                           android:layout_marginStart="8dp"
+                           android:layout_weight="1"
+                           android:fontFamily="@font/garet"
+                           android:lineSpacingExtra="2dp"
+                           android:text="Identify technical issues and improve application functionality."
+                           android:textColor="#000000"
+                           android:textSize="13sp" />
+                   </LinearLayout>
+                   <TextView
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginTop="6dp"
+                       android:fontFamily="@font/garet"
+                       android:lineSpacingExtra="2dp"
+                       android:text="Users may manage available cookie or device permissions through their browser or device settings."
+                       android:textColor="#000000"
+                       android:textSize="13sp" />
+                   <TextView
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginTop="14dp"
+                       android:fontFamily="@font/heavitas"
+                       android:text="7. User Rights and Data Privacy"
+                       android:textColor="#000000"
+                       android:textSize="11sp" />
+                   <TextView
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginTop="6dp"
+                       android:fontFamily="@font/garet"
+                       android:lineSpacingExtra="2dp"
+                       android:text="Under the Philippine Data Privacy Act of 2012, users have the right to:"
+                       android:textColor="#000000"
+                       android:textSize="13sp" />
+                   <LinearLayout
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginStart="6dp"
+                       android:layout_marginTop="4dp"
+                       android:orientation="horizontal">
+
+
+                       <TextView
+                           android:layout_width="wrap_content"
+                           android:layout_height="wrap_content"
+                           android:fontFamily="@font/garet"
+                           android:text="•"
+                           android:textColor="#000000"
+                           android:textSize="13sp" />
+
+
+                       <TextView
+                           android:layout_width="0dp"
+                           android:layout_height="wrap_content"
+                           android:layout_marginStart="8dp"
+                           android:layout_weight="1"
+                           android:fontFamily="@font/garet"
+                           android:lineSpacingExtra="2dp"
+                           android:text="Right to Be Informed: Know how and why their personal information is collected and processed."
+                           android:textColor="#000000"
+                           android:textSize="13sp" />
+                   </LinearLayout>
+                   <LinearLayout
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginStart="6dp"
+                       android:layout_marginTop="4dp"
+                       android:orientation="horizontal">
+
+
+                       <TextView
+                           android:layout_width="wrap_content"
+                           android:layout_height="wrap_content"
+                           android:fontFamily="@font/garet"
+                           android:text="•"
+                           android:textColor="#000000"
+                           android:textSize="13sp" />
+
+
+                       <TextView
+                           android:layout_width="0dp"
+                           android:layout_height="wrap_content"
+                           android:layout_marginStart="8dp"
+                           android:layout_weight="1"
+                           android:fontFamily="@font/garet"
+                           android:lineSpacingExtra="2dp"
+                           android:text="Right to Access: Request access to their personal information."
+                           android:textColor="#000000"
+                           android:textSize="13sp" />
+                   </LinearLayout>
+                   <LinearLayout
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginStart="6dp"
+                       android:layout_marginTop="4dp"
+                       android:orientation="horizontal">
+
+
+                       <TextView
+                           android:layout_width="wrap_content"
+                           android:layout_height="wrap_content"
+                           android:fontFamily="@font/garet"
+                           android:text="•"
+                           android:textColor="#000000"
+                           android:textSize="13sp" />
+
+
+                       <TextView
+                           android:layout_width="0dp"
+                           android:layout_height="wrap_content"
+                           android:layout_marginStart="8dp"
+                           android:layout_weight="1"
+                           android:fontFamily="@font/garet"
+                           android:lineSpacingExtra="2dp"
+                           android:text="Right to Rectification: Request corrections to inaccurate or incomplete information."
+                           android:textColor="#000000"
+                           android:textSize="13sp" />
+                   </LinearLayout>
+                   <LinearLayout
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginStart="6dp"
+                       android:layout_marginTop="4dp"
+                       android:orientation="horizontal">
+
+
+                       <TextView
+                           android:layout_width="wrap_content"
+                           android:layout_height="wrap_content"
+                           android:fontFamily="@font/garet"
+                           android:text="•"
+                           android:textColor="#000000"
+                           android:textSize="13sp" />
+
+
+                       <TextView
+                           android:layout_width="0dp"
+                           android:layout_height="wrap_content"
+                           android:layout_marginStart="8dp"
+                           android:layout_weight="1"
+                           android:fontFamily="@font/garet"
+                           android:lineSpacingExtra="2dp"
+                           android:text="Right to Erasure or Blocking: Request the removal or blocking of personal information when legally justified."
+                           android:textColor="#000000"
+                           android:textSize="13sp" />
+                   </LinearLayout>
+                   <LinearLayout
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginStart="6dp"
+                       android:layout_marginTop="4dp"
+                       android:orientation="horizontal">
+
+
+                       <TextView
+                           android:layout_width="wrap_content"
+                           android:layout_height="wrap_content"
+                           android:fontFamily="@font/garet"
+                           android:text="•"
+                           android:textColor="#000000"
+                           android:textSize="13sp" />
+
+
+                       <TextView
+                           android:layout_width="0dp"
+                           android:layout_height="wrap_content"
+                           android:layout_marginStart="8dp"
+                           android:layout_weight="1"
+                           android:fontFamily="@font/garet"
+                           android:lineSpacingExtra="2dp"
+                           android:text="Right to Object: Object to certain types of personal information processing."
+                           android:textColor="#000000"
+                           android:textSize="13sp" />
+                   </LinearLayout>
+                   <LinearLayout
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginStart="6dp"
+                       android:layout_marginTop="4dp"
+                       android:orientation="horizontal">
+
+
+                       <TextView
+                           android:layout_width="wrap_content"
+                           android:layout_height="wrap_content"
+                           android:fontFamily="@font/garet"
+                           android:text="•"
+                           android:textColor="#000000"
+                           android:textSize="13sp" />
+
+
+                       <TextView
+                           android:layout_width="0dp"
+                           android:layout_height="wrap_content"
+                           android:layout_marginStart="8dp"
+                           android:layout_weight="1"
+                           android:fontFamily="@font/garet"
+                           android:lineSpacingExtra="2dp"
+                           android:text="Right to Data Portability: Request a copy of eligible personal information in a commonly used electronic format."
+                           android:textColor="#000000"
+                           android:textSize="13sp" />
+                   </LinearLayout>
+                   <LinearLayout
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginStart="6dp"
+                       android:layout_marginTop="4dp"
+                       android:orientation="horizontal">
+
+
+                       <TextView
+                           android:layout_width="wrap_content"
+                           android:layout_height="wrap_content"
+                           android:fontFamily="@font/garet"
+                           android:text="•"
+                           android:textColor="#000000"
+                           android:textSize="13sp" />
+
+
+                       <TextView
+                           android:layout_width="0dp"
+                           android:layout_height="wrap_content"
+                           android:layout_marginStart="8dp"
+                           android:layout_weight="1"
+                           android:fontFamily="@font/garet"
+                           android:lineSpacingExtra="2dp"
+                           android:text="Right to File a Complaint: File a complaint with the National Privacy Commission when their data privacy rights have been violated."
+                           android:textColor="#000000"
+                           android:textSize="13sp" />
+                   </LinearLayout>
+                   <TextView
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginTop="6dp"
+                       android:fontFamily="@font/garet"
+                       android:lineSpacingExtra="2dp"
+                       android:text="Requests may be submitted through Trippin’ customer support and will be handled in accordance with applicable laws."
+                       android:textColor="#000000"
+                       android:textSize="13sp" />
+                   <TextView
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginTop="14dp"
+                       android:fontFamily="@font/heavitas"
+                       android:text="8. Children’s Privacy"
+                       android:textColor="#000000"
+                       android:textSize="11sp" />
+                   <TextView
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginTop="6dp"
+                       android:fontFamily="@font/garet"
+                       android:lineSpacingExtra="2dp"
+                       android:text="Trippin’ is primarily intended for users aged 18 or older to independently create bookings."
+                       android:textColor="#000000"
+                       android:textSize="13sp" />
+                   <TextView
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginTop="6dp"
+                       android:fontFamily="@font/garet"
+                       android:lineSpacingExtra="2dp"
+                       android:text="Minors may participate in eligible travel activities when accompanied by a parent, legal guardian, or authorized adult, subject to the applicable tour provider’s requirements."
+                       android:textColor="#000000"
+                       android:textSize="13sp" />
+                   <TextView
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginTop="6dp"
+                       android:fontFamily="@font/garet"
+                       android:lineSpacingExtra="2dp"
+                       android:text="We do not knowingly collect unnecessary personal information from children. Any information required for a minor’s participation must be handled with appropriate parental or guardian involvement and safeguards."
+                       android:textColor="#000000"
+                       android:textSize="13sp" />
+                   <TextView
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginTop="14dp"
+                       android:fontFamily="@font/heavitas"
+                       android:text="9. Third-Party Links and Services"
+                       android:textColor="#000000"
+                       android:textSize="11sp" />
+                   <TextView
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginTop="6dp"
+                       android:fontFamily="@font/garet"
+                       android:lineSpacingExtra="2dp"
+                       android:text="Trippin’ may contain links to external websites, payment services, hotel providers, and other third-party platforms."
+                       android:textColor="#000000"
+                       android:textSize="13sp" />
+                   <TextView
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginTop="6dp"
+                       android:fontFamily="@font/garet"
+                       android:lineSpacingExtra="2dp"
+                       android:text="These services may have their own privacy policies and data collection practices. Trippin’ is not responsible for the privacy practices of external websites and encourages users to review their respective privacy policies before providing personal information."
+                       android:textColor="#000000"
+                       android:textSize="13sp" />
+                   <TextView
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginTop="14dp"
+                       android:fontFamily="@font/heavitas"
+                       android:text="10. Changes to This Privacy Policy"
+                       android:textColor="#000000"
+                       android:textSize="11sp" />
+                   <TextView
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginTop="6dp"
+                       android:fontFamily="@font/garet"
+                       android:lineSpacingExtra="2dp"
+                       android:text="Trippin’ may update this Privacy Policy to reflect changes in its services, application features, or applicable privacy regulations."
+                       android:textColor="#000000"
+                       android:textSize="13sp" />
+                   <TextView
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginTop="6dp"
+                       android:fontFamily="@font/garet"
+                       android:lineSpacingExtra="2dp"
+                       android:text="Users will be informed of significant changes through the application or their registered contact information. The updated policy will include its latest revision date."
+                       android:textColor="#000000"
+                       android:textSize="13sp" />
+                   <TextView
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginTop="14dp"
+                       android:fontFamily="@font/heavitas"
+                       android:text="11. Contact Us"
+                       android:textColor="#000000"
+                       android:textSize="11sp" />
+                   <TextView
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginTop="6dp"
+                       android:fontFamily="@font/garet"
+                       android:lineSpacingExtra="2dp"
+                       android:text="For questions, concerns, or requests regarding your personal information and privacy rights, you may contact the Trippin’ support team through the contact details provided in the application."
+                       android:textColor="#000000"
+                       android:textSize="13sp" />
+                   <TextView
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginTop="6dp"
+                       android:fontFamily="@font/garet"
+                       android:lineSpacingExtra="2dp"
+                       android:text="Privacy Support Email: trippin2026@gmail.com"
+                       android:textColor="#000000"
+                       android:textSize="13sp" />
+
+
+               </LinearLayout>
+           </ScrollView>
+       </com.google.android.material.card.MaterialCardView>
+
+
+       <Button
+           android:id="@+id/btnClosePrivacy"
+           android:layout_width="wrap_content"
+           android:layout_height="wrap_content"
+           android:layout_gravity="center_horizontal"
+           android:layout_marginTop="12dp"
+           android:backgroundTint="#F2F7A0"
+           android:fontFamily="@font/heavitas"
+           android:paddingStart="40dp"
+           android:paddingTop="10dp"
+           android:paddingEnd="40dp"
+           android:paddingBottom="10dp"
+           android:text="CLOSE"
+           android:textColor="#000000"
+           android:textSize="14sp" />
+
+
+   </LinearLayout>
+</com.google.android.material.card.MaterialCardView>
+
