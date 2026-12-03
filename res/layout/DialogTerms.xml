@@ -1,0 +1,352 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+   xmlns:app="http://schemas.android.com/apk/res-auto"
+   android:layout_width="match_parent"
+   android:layout_height="match_parent"
+   app:cardBackgroundColor="#65D0F4"
+   app:cardCornerRadius="28dp"
+   app:cardElevation="0dp"
+   app:strokeColor="#2373F4"
+   app:strokeWidth="3dp">
+
+
+   <LinearLayout
+       android:layout_width="match_parent"
+       android:layout_height="match_parent"
+       android:orientation="vertical"
+       android:paddingStart="16dp"
+       android:paddingTop="20dp"
+       android:paddingEnd="16dp"
+       android:paddingBottom="16dp">
+
+
+       <TextView
+           android:layout_width="match_parent"
+           android:layout_height="wrap_content"
+           android:fontFamily="@font/heavitas"
+           android:gravity="center"
+           android:text="TERMS AND CONDITIONS"
+           android:textColor="#000000"
+           android:textSize="16sp" />
+
+
+      
+       <com.google.android.material.card.MaterialCardView
+           android:layout_width="match_parent"
+           android:layout_height="0dp"
+           android:layout_marginTop="12dp"
+           android:layout_weight="1"
+           app:cardBackgroundColor="#FFFFFF"
+           app:cardCornerRadius="12dp"
+           app:cardElevation="0dp"
+           app:strokeColor="#000000"
+           app:strokeWidth="1.5dp">
+
+
+           <ScrollView
+               android:layout_width="match_parent"
+               android:layout_height="match_parent"
+               android:fadeScrollbars="false"
+               android:scrollbars="vertical">
+
+
+               <LinearLayout
+                   android:layout_width="match_parent"
+                   android:layout_height="wrap_content"
+                   android:orientation="vertical"
+                   android:padding="14dp">
+
+
+                   <TextView
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginTop="0dp"
+                       android:fontFamily="@font/garet"
+                       android:lineSpacingExtra="2dp"
+                       android:text="By creating a Trippin’ account or booking a travel package through the platform, you agree to the following Terms and Conditions."
+                       android:textColor="#000000"
+                       android:textSize="13sp" />
+                   <TextView
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginTop="14dp"
+                       android:fontFamily="@font/heavitas"
+                       android:text="1. Account Registration"
+                       android:textColor="#000000"
+                       android:textSize="11sp" />
+                   <TextView
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginTop="6dp"
+                       android:fontFamily="@font/garet"
+                       android:lineSpacingExtra="2dp"
+                       android:text="Users must provide accurate and complete personal information when creating an account. Each user is responsible for maintaining the confidentiality of their login credentials and for activities conducted through their account. Providing false information or using another person’s account without permission may result in account suspension."
+                       android:textColor="#000000"
+                       android:textSize="13sp" />
+                   <TextView
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginTop="14dp"
+                       android:fontFamily="@font/heavitas"
+                       android:text="2. Age Requirements"
+                       android:textColor="#000000"
+                       android:textSize="11sp" />
+                   <TextView
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginTop="6dp"
+                       android:fontFamily="@font/garet"
+                       android:lineSpacingExtra="2dp"
+                       android:text="Users must be at least 18 years old to create bookings independently. Minors may participate in eligible trips when accompanied by a parent, legal guardian, or authorized adult, subject to the tour provider’s requirements. The accompanying adult is responsible for the minor throughout the trip."
+                       android:textColor="#000000"
+                       android:textSize="13sp" />
+                   <TextView
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginTop="14dp"
+                       android:fontFamily="@font/heavitas"
+                       android:text="3. Booking and Confirmation"
+                       android:textColor="#000000"
+                       android:textSize="11sp" />
+                   <TextView
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginTop="6dp"
+                       android:fontFamily="@font/garet"
+                       android:lineSpacingExtra="2dp"
+                       android:text="All bookings are subject to availability and confirmation. A booking is considered confirmed once the required payment has been completed, the reservation has been accepted, and a booking reference code has been issued. Users will receive booking details and updates through their registered email address or contact number."
+                       android:textColor="#000000"
+                       android:textSize="13sp" />
+                   <TextView
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginTop="14dp"
+                       android:fontFamily="@font/heavitas"
+                       android:text="4. Payment Terms"
+                       android:textColor="#000000"
+                       android:textSize="11sp" />
+                   <TextView
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginTop="6dp"
+                       android:fontFamily="@font/garet"
+                       android:lineSpacingExtra="2dp"
+                       android:text="Users must complete payments using the available payment methods and within the deadlines indicated in the booking details. Failure to complete payment within the specified period may result in automatic cancellation of the reservation. Any applicable fees or additional charges will be communicated before payment."
+                       android:textColor="#000000"
+                       android:textSize="13sp" />
+                   <TextView
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginTop="14dp"
+                       android:fontFamily="@font/heavitas"
+                       android:text="5. Booking Changes and Cancellations"
+                       android:textColor="#000000"
+                       android:textSize="11sp" />
+                   <TextView
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginTop="6dp"
+                       android:fontFamily="@font/garet"
+                       android:lineSpacingExtra="2dp"
+                       android:text="Requests for changes, rescheduling, or cancellations must be submitted through the designated Trippin’ support channel. Approval depends on the applicable tour provider’s policies, availability, and cancellation terms. Any applicable cancellation fees or refund deductions will be communicated to the user."
+                       android:textColor="#000000"
+                       android:textSize="13sp" />
+                   <TextView
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginTop="14dp"
+                       android:fontFamily="@font/heavitas"
+                       android:text="6. Refund Policy"
+                       android:textColor="#000000"
+                       android:textSize="11sp" />
+                   <TextView
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginTop="6dp"
+                       android:fontFamily="@font/garet"
+                       android:lineSpacingExtra="2dp"
+                       android:text="Refund eligibility depends on the reason for cancellation, the selected package, and the applicable provider’s refund policy. Approved refunds will be processed through the original payment method or another agreed method within the communicated processing period. Refunds will be handled in accordance with applicable consumer protection laws."
+                       android:textColor="#000000"
+                       android:textSize="13sp" />
+                   <TextView
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginTop="14dp"
+                       android:fontFamily="@font/heavitas"
+                       android:text="7. Traveler Responsibilities"
+                       android:textColor="#000000"
+                       android:textSize="11sp" />
+                   <TextView
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginTop="6dp"
+                       android:fontFamily="@font/garet"
+                       android:lineSpacingExtra="2dp"
+                       android:text="Travelers are expected to arrive at the designated meeting points on time, provide accurate booking information, follow the itinerary, and respect local rules and regulations. Failure to follow the tour schedule or missing a scheduled activity may result in forfeiting that activity without an automatic refund."
+                       android:textColor="#000000"
+                       android:textSize="13sp" />
+                   <TextView
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginTop="14dp"
+                       android:fontFamily="@font/heavitas"
+                       android:text="8. Health and Safety Guidelines"
+                       android:textColor="#000000"
+                       android:textSize="11sp" />
+                   <TextView
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginTop="6dp"
+                       android:fontFamily="@font/garet"
+                       android:lineSpacingExtra="2dp"
+                       android:text="Travelers must consider their physical condition and any activity-specific requirements before booking. Participants must follow the safety instructions of tour guides and activity operators. Certain activities may have age, health, or physical requirements. Trippin’ reserves the right to restrict participation in an activity when necessary for safety."
+                       android:textColor="#000000"
+                       android:textSize="13sp" />
+                   <TextView
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginTop="14dp"
+                       android:fontFamily="@font/heavitas"
+                       android:text="9. Weather Conditions and Unforeseen Events"
+                       android:textColor="#000000"
+                       android:textSize="11sp" />
+                   <TextView
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginTop="6dp"
+                       android:fontFamily="@font/garet"
+                       android:lineSpacingExtra="2dp"
+                       android:text="Travel schedules and activities may be modified, postponed, or canceled due to severe weather, natural disasters, transportation disruptions, government restrictions, or other circumstances beyond reasonable control. Trippin’ will coordinate with the relevant providers to communicate available alternatives, rescheduling arrangements, or applicable refunds."
+                       android:textColor="#000000"
+                       android:textSize="13sp" />
+                   <TextView
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginTop="14dp"
+                       android:fontFamily="@font/heavitas"
+                       android:text="10. Third-Party Service Providers"
+                       android:textColor="#000000"
+                       android:textSize="11sp" />
+                   <TextView
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginTop="6dp"
+                       android:fontFamily="@font/garet"
+                       android:lineSpacingExtra="2dp"
+                       android:text="Some travel packages include services provided by partner hotels, transportation companies, tour operators, and local activity providers. These services are subject to the respective provider’s policies and availability. Any concerns regarding service delivery may be reported to Trippin’ support for appropriate assistance."
+                       android:textColor="#000000"
+                       android:textSize="13sp" />
+                   <TextView
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginTop="14dp"
+                       android:fontFamily="@font/heavitas"
+                       android:text="11. Account Suspension and Misuse"
+                       android:textColor="#000000"
+                       android:textSize="11sp" />
+                   <TextView
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginTop="6dp"
+                       android:fontFamily="@font/garet"
+                       android:lineSpacingExtra="2dp"
+                       android:text="Trippin’ reserves the right to suspend or terminate accounts involved in fraudulent bookings, misleading information, abusive behavior, unauthorized transactions, or violations of these Terms and Conditions, subject to applicable laws and proper handling of affected bookings."
+                       android:textColor="#000000"
+                       android:textSize="13sp" />
+                   <TextView
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginTop="14dp"
+                       android:fontFamily="@font/heavitas"
+                       android:text="12. Personal Information and Privacy"
+                       android:textColor="#000000"
+                       android:textSize="11sp" />
+                   <TextView
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginTop="6dp"
+                       android:fontFamily="@font/garet"
+                       android:lineSpacingExtra="2dp"
+                       android:text="Trippin’ collects and processes personal information, such as names, contact details, and booking information, to manage accounts, process reservations, and provide travel-related updates. Personal information will be handled in accordance with the Philippine Data Privacy Act of 2012 and Trippin’s Privacy Policy."
+                       android:textColor="#000000"
+                       android:textSize="13sp" />
+                   <TextView
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginTop="6dp"
+                       android:fontFamily="@font/garet"
+                       android:lineSpacingExtra="2dp"
+                       android:text="Users may exercise their applicable data privacy rights or request assistance with their personal information by contacting Trippin’ support."
+                       android:textColor="#000000"
+                       android:textSize="13sp" />
+                   <TextView
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginTop="14dp"
+                       android:fontFamily="@font/heavitas"
+                       android:text="13. Changes to Terms and Conditions"
+                       android:textColor="#000000"
+                       android:textSize="11sp" />
+                   <TextView
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginTop="6dp"
+                       android:fontFamily="@font/garet"
+                       android:lineSpacingExtra="2dp"
+                       android:text="Trippin’ may update these Terms and Conditions when necessary. Users will be notified of significant changes through the application or their registered contact information. Continued use of the platform after the effective date of the updated terms constitutes acceptance, where permitted by law."
+                       android:textColor="#000000"
+                       android:textSize="13sp" />
+                   <TextView
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginTop="14dp"
+                       android:fontFamily="@font/heavitas"
+                       android:text="14. Contact and Customer Support"
+                       android:textColor="#000000"
+                       android:textSize="11sp" />
+                   <TextView
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginTop="6dp"
+                       android:fontFamily="@font/garet"
+                       android:lineSpacingExtra="2dp"
+                       android:text="For questions, booking concerns, cancellation requests, or other assistance, users may contact the Trippin’ customer support team through the contact details provided in the application."
+                       android:textColor="#000000"
+                       android:textSize="13sp" />
+                   <TextView
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_marginTop="14dp"
+                       android:fontFamily="@font/garet"
+                       android:lineSpacingExtra="2dp"
+                       android:text="By creating an account or proceeding with a booking, you acknowledge that you have read, understood, and agreed to these Terms and Conditions."
+                       android:textColor="#000000"
+                       android:textSize="13sp"
+                       android:textStyle="bold" />
+
+
+               </LinearLayout>
+           </ScrollView>
+       </com.google.android.material.card.MaterialCardView>
+
+
+       <Button
+           android:id="@+id/btnCloseTerms"
+           android:layout_width="wrap_content"
+           android:layout_height="wrap_content"
+           android:layout_gravity="center_horizontal"
+           android:layout_marginTop="12dp"
+           android:backgroundTint="#F2F7A0"
+           android:fontFamily="@font/heavitas"
+           android:paddingStart="40dp"
+           android:paddingTop="10dp"
+           android:paddingEnd="40dp"
+           android:paddingBottom="10dp"
+           android:text="CLOSE"
+           android:textColor="#000000"
+           android:textSize="14sp" />
+
+
+   </LinearLayout>
+</com.google.android.material.card.MaterialCardView>
+
