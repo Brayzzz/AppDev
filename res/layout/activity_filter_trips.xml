@@ -1,0 +1,499 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+   xmlns:android="http://schemas.android.com/apk/res/android"
+   xmlns:app="http://schemas.android.com/apk/res-auto"
+   xmlns:tools="http://schemas.android.com/tools"
+   android:id="@+id/main"
+   android:layout_width="match_parent"
+   android:layout_height="match_parent"
+   android:background="#AEB4BA"
+   android:padding="16dp"
+   tools:ignore="HardcodedText,TextFields">
+
+
+   <LinearLayout
+       android:id="@+id/dialogCard"
+       android:layout_width="match_parent"
+       android:layout_height="wrap_content"
+       android:layout_gravity="center"
+       android:background="@drawable/bg_dialog_card"
+       android:orientation="vertical"
+       android:padding="14dp">
+
+
+       <!-- Header -->
+       <FrameLayout
+           android:layout_width="match_parent"
+           android:layout_height="wrap_content">
+
+
+           <TextView
+               android:layout_width="wrap_content"
+               android:layout_height="wrap_content"
+               android:layout_gravity="center"
+               android:fontFamily="@font/heavitas"
+               android:text="FILTER TRIPS"
+               android:textColor="#000000"
+               android:textSize="20sp" />
+
+
+           <ImageView
+               android:id="@+id/btnCloseFilter"
+               android:layout_width="34dp"
+               android:layout_height="34dp"
+               android:layout_gravity="end|center_vertical"
+               android:background="@drawable/bg_close_circle"
+               android:clickable="true"
+               android:contentDescription="Close filters"
+               android:focusable="true"
+               android:padding="7dp"
+               app:srcCompat="@drawable/ic_close" />
+       </FrameLayout>
+
+
+       <!-- Scroll Function -->
+       <ScrollView
+           android:layout_width="match_parent"
+           android:layout_height="340dp"
+           android:layout_marginTop="12dp"
+           android:background="@drawable/bg_filter_box"
+           android:padding="2dp"
+           android:scrollbars="none">
+
+
+           <LinearLayout
+               android:layout_width="match_parent"
+               android:layout_height="wrap_content"
+               android:orientation="vertical"
+               android:paddingHorizontal="15dp"
+               android:paddingTop="15dp"
+               android:paddingBottom="12dp">
+
+
+               <!-- Heading -->
+               <TextView
+                   android:layout_width="wrap_content"
+                   android:layout_height="wrap_content"
+                   android:fontFamily="@font/heavitas"
+                   android:text="FILTERS"
+                   android:textColor="#000000"
+                   android:textSize="14sp" />
+
+
+               <!-- MAX PRICE -->
+               <LinearLayout
+                   android:layout_width="match_parent"
+                   android:layout_height="wrap_content"
+                   android:layout_marginTop="14dp"
+                   android:gravity="center_vertical"
+                   android:orientation="horizontal">
+
+
+                   <TextView
+                       android:layout_width="0dp"
+                       android:layout_height="wrap_content"
+                       android:layout_weight="1"
+                       android:fontFamily="@font/heavitas"
+                       android:text="MAX PRICE"
+                       android:textColor="#000000"
+                       android:textSize="11sp" />
+
+
+                   <TextView
+                       android:id="@+id/tvMaxPriceValue"
+                       android:layout_width="wrap_content"
+                       android:layout_height="wrap_content"
+                       android:fontFamily="@font/garet"
+                       android:text="P20,000"
+                       android:textColor="#2F7BEA"
+                       android:textSize="12sp"
+                       android:textStyle="bold" />
+               </LinearLayout>
+
+
+               <SeekBar
+                   android:id="@+id/seekMaxPrice"
+                   android:layout_width="match_parent"
+                   android:layout_height="wrap_content"
+                   android:layout_marginTop="6dp"
+                   android:max="100"
+                   android:paddingStart="12dp"
+                   android:paddingEnd="12dp"
+                   android:progress="100"
+                   android:progressDrawable="@drawable/seekbar_track"
+                   android:splitTrack="false"
+                   android:thumb="@drawable/seekbar_thumb" />
+
+
+               <LinearLayout
+                   android:layout_width="match_parent"
+                   android:layout_height="wrap_content"
+                   android:orientation="horizontal">
+
+
+                   <TextView
+                       android:layout_width="0dp"
+                       android:layout_height="wrap_content"
+                       android:layout_weight="1"
+                       android:fontFamily="@font/garet"
+                       android:text="P2,000"
+                       android:textColor="#000000"
+                       android:textSize="9sp"
+                       android:textStyle="bold" />
+
+
+                   <TextView
+                       android:layout_width="wrap_content"
+                       android:layout_height="wrap_content"
+                       android:fontFamily="@font/garet"
+                       android:text="P20,000"
+                       android:textColor="#000000"
+                       android:textSize="9sp"
+                       android:textStyle="bold" />
+               </LinearLayout>
+
+
+               <View
+                   android:layout_width="match_parent"
+                   android:layout_height="1dp"
+                   android:layout_marginTop="12dp"
+                   android:layout_marginBottom="12dp"
+                   android:background="#D0D0D0" />
+
+
+               <!-- DURATION -->
+               <TextView
+                   android:layout_width="wrap_content"
+                   android:layout_height="wrap_content"
+                   android:fontFamily="@font/heavitas"
+                   android:text="DURATION"
+                   android:textColor="#000000"
+                   android:textSize="11sp" />
+
+
+               <LinearLayout
+                   android:layout_width="match_parent"
+                   android:layout_height="wrap_content"
+                   android:layout_marginTop="4dp"
+                   android:orientation="horizontal">
+
+
+                   <CheckBox
+                       android:id="@+id/cbDays12"
+                       android:layout_width="0dp"
+                       android:layout_height="wrap_content"
+                       android:layout_weight="1"
+                       android:fontFamily="@font/garet"
+                       android:text="1-2 DAYS"
+                       android:textColor="#000000"
+                       android:textSize="10sp"
+                       android:textStyle="bold"
+                       app:buttonTint="#000000" />
+
+
+                   <CheckBox
+                       android:id="@+id/cbDays34"
+                       android:layout_width="0dp"
+                       android:layout_height="wrap_content"
+                       android:layout_weight="1"
+                       android:fontFamily="@font/garet"
+                       android:text="3-4 DAYS"
+                       android:textColor="#000000"
+                       android:textSize="10sp"
+                       android:textStyle="bold"
+                       app:buttonTint="#000000" />
+
+
+                   <CheckBox
+                       android:id="@+id/cbDays5"
+                       android:layout_width="0dp"
+                       android:layout_height="wrap_content"
+                       android:layout_weight="1"
+                       android:fontFamily="@font/garet"
+                       android:text="5+ days"
+                       android:textColor="#000000"
+                       android:textSize="10sp"
+                       android:textStyle="bold"
+                       app:buttonTint="#000000" />
+
+
+               </LinearLayout>
+
+
+               <View
+                   android:layout_width="match_parent"
+                   android:layout_height="1dp"
+                   android:layout_marginTop="12dp"
+                   android:layout_marginBottom="12dp"
+                   android:background="#D0D0D0" />
+
+
+               <!-- CATEGORY -->
+               <TextView
+                   android:layout_width="wrap_content"
+                   android:layout_height="wrap_content"
+                   android:fontFamily="@font/heavitas"
+                   android:text="CATEGORY"
+                   android:textColor="#000000"
+                   android:textSize="11sp" />
+
+
+               <LinearLayout
+                   android:layout_width="match_parent"
+                   android:layout_height="wrap_content"
+                   android:layout_marginTop="8dp"
+                   android:orientation="horizontal">
+
+
+                   <TextView
+                       android:layout_width="0dp"
+                       android:layout_height="wrap_content"
+                       android:layout_weight="1"
+
+
+                       android:background="@drawable/bg_filter_chip"
+                       android:clickable="true"
+                       android:focusable="true"
+                       android:fontFamily="@font/heavitas"
+                       android:gravity="center"
+                       android:maxLines="1"
+                       android:paddingTop="6dp"
+                       android:paddingBottom="8dp"
+                       android:text="BEACH"
+                       android:textColor="#000000"
+                       android:textSize="9sp" />
+
+
+                   <TextView
+                       android:layout_width="0dp"
+                       android:layout_height="wrap_content"
+                       android:layout_weight="1"
+                       android:layout_marginStart="6dp"
+                       android:background="@drawable/bg_filter_chip"
+                       android:clickable="true"
+                       android:focusable="true"
+                       android:fontFamily="@font/heavitas"
+                       android:gravity="center"
+                       android:maxLines="1"
+                       android:paddingTop="6dp"
+                       android:paddingBottom="8dp"
+                       android:text="ISLAND"
+                       android:textColor="#000000"
+                       android:textSize="9sp" />
+
+
+                   <TextView
+                       android:layout_width="0dp"
+                       android:layout_height="wrap_content"
+                       android:layout_weight="1"
+                       android:layout_marginStart="6dp"
+                       android:background="@drawable/bg_filter_chip"
+                       android:clickable="true"
+                       android:focusable="true"
+                       android:fontFamily="@font/heavitas"
+                       android:gravity="center"
+                       android:maxLines="1"
+                       android:paddingTop="6dp"
+                       android:paddingBottom="8dp"
+                       android:text="MOUNTAIN"
+                       android:textColor="#000000"
+                       android:textSize="9sp" />
+               </LinearLayout>
+
+
+               <LinearLayout
+                   android:layout_width="match_parent"
+                   android:layout_height="wrap_content"
+                   android:layout_marginTop="8dp"
+                   android:orientation="horizontal">
+
+
+                   <TextView
+                       android:layout_width="0dp"
+                       android:layout_height="wrap_content"
+                       android:layout_weight="1"
+
+
+                       android:background="@drawable/bg_filter_chip"
+                       android:clickable="true"
+                       android:focusable="true"
+                       android:fontFamily="@font/heavitas"
+                       android:gravity="center"
+                       android:maxLines="1"
+                       android:paddingTop="6dp"
+                       android:paddingBottom="8dp"
+                       android:text="ADVENTURE"
+                       android:textColor="#000000"
+                       android:textSize="9sp" />
+
+
+                   <TextView
+                       android:layout_width="0dp"
+                       android:layout_height="wrap_content"
+                       android:layout_weight="1"
+                       android:layout_marginStart="6dp"
+                       android:background="@drawable/bg_filter_chip"
+                       android:clickable="true"
+                       android:focusable="true"
+                       android:fontFamily="@font/heavitas"
+                       android:gravity="center"
+                       android:maxLines="1"
+                       android:paddingTop="6dp"
+                       android:paddingBottom="8dp"
+                       android:text="CITY"
+                       android:textColor="#000000"
+                       android:textSize="9sp" />
+
+
+                   <TextView
+                       android:layout_width="0dp"
+                       android:layout_height="wrap_content"
+                       android:layout_weight="1"
+                       android:layout_marginStart="6dp"
+                       android:background="@drawable/bg_filter_chip"
+                       android:clickable="true"
+                       android:focusable="true"
+                       android:fontFamily="@font/heavitas"
+                       android:gravity="center"
+                       android:maxLines="1"
+                       android:paddingTop="6dp"
+                       android:paddingBottom="8dp"
+                       android:text="CULTURE"
+                       android:textColor="#000000"
+                       android:textSize="9sp" />
+               </LinearLayout>
+
+
+
+
+               <View
+                   android:layout_width="match_parent"
+                   android:layout_height="1dp"
+                   android:layout_marginTop="12dp"
+                   android:layout_marginBottom="12dp"
+                   android:background="#D0D0D0" />
+
+
+               <!-- RATED 4.5 AND UP -->
+               <LinearLayout
+                   android:layout_width="match_parent"
+                   android:layout_height="wrap_content"
+                   android:gravity="center_vertical"
+                   android:orientation="horizontal">
+
+
+                   <TextView
+                       android:layout_width="0dp"
+                       android:layout_height="wrap_content"
+                       android:layout_weight="1"
+                       android:fontFamily="@font/garet"
+                       android:text="Rated 4.5 and up"
+                       android:textColor="#000000"
+                       android:textSize="11sp" />
+
+
+                   <androidx.appcompat.widget.SwitchCompat
+                       android:id="@+id/switchRated"
+                       android:layout_width="wrap_content"
+                       android:layout_height="wrap_content"
+                       android:checked="true"
+                       app:thumbTint="#FFFFFF"
+                       app:trackTint="@color/switch_track" />
+               </LinearLayout>
+
+
+               <View
+                   android:layout_width="match_parent"
+                   android:layout_height="1dp"
+                   android:layout_marginTop="12dp"
+                   android:layout_marginBottom="12dp"
+                   android:background="#D0D0D0" />
+
+
+               <!-- SORT BY -->
+               <TextView
+                   android:layout_width="wrap_content"
+                   android:layout_height="wrap_content"
+                   android:fontFamily="@font/heavitas"
+                   android:text="SORT BY"
+                   android:textColor="#000000"
+                   android:textSize="11sp" />
+
+
+               <FrameLayout
+                   android:id="@+id/rowSortBy"
+                   android:layout_width="match_parent"
+                   android:layout_height="wrap_content"
+                   android:layout_marginTop="6dp"
+                   android:clickable="true"
+                   android:focusable="true">
+
+
+                   <TextView
+                       android:id="@+id/tvSortValue"
+                       android:layout_width="wrap_content"
+                       android:layout_height="wrap_content"
+                       android:layout_gravity="start|center_vertical"
+                       android:fontFamily="@font/garet"
+                       android:text="RECOMMENDED"
+                       android:textColor="#000000"
+                       android:textSize="10sp"
+                       android:textStyle="bold" />
+
+
+                   <ImageView
+                       android:layout_width="24dp"
+                       android:layout_height="24dp"
+                       android:layout_gravity="end|center_vertical"
+                       android:contentDescription="Open sort options"
+                       app:srcCompat="@drawable/ic_chevron_down" />
+               </FrameLayout>
+           </LinearLayout>
+       </ScrollView>
+
+
+       <!-- Bottom buttons -->
+       <LinearLayout
+           android:layout_width="match_parent"
+           android:layout_height="wrap_content"
+           android:layout_marginTop="12dp"
+           android:orientation="horizontal">
+
+
+           <TextView
+               android:id="@+id/btnClearFilters"
+               android:layout_width="0dp"
+               android:layout_height="46dp"
+               android:layout_weight="1"
+               android:background="@drawable/bg_btn_clear"
+               android:clickable="true"
+               android:focusable="true"
+               android:fontFamily="@font/garet"
+               android:gravity="center"
+               android:paddingBottom="2dp"
+               android:text="CLEAR ALL FILTERS"
+               android:textColor="#000000"
+               android:textSize="10sp"
+               android:textStyle="bold" />
+
+
+           <TextView
+               android:id="@+id/btnShowTrips"
+               android:layout_width="0dp"
+               android:layout_height="46dp"
+               android:layout_marginStart="10dp"
+               android:layout_weight="1"
+               android:background="@drawable/bg_btn_apply"
+               android:clickable="true"
+               android:focusable="true"
+               android:fontFamily="@font/garet"
+               android:gravity="center"
+               android:paddingBottom="2dp"
+               android:text="SHOW 9 TRIPS"
+               android:textColor="#000000"
+               android:textSize="11sp"
+               android:textStyle="bold" />
+       </LinearLayout>
+   </LinearLayout>
+</FrameLayout>
+
