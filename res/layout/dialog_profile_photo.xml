@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:cardBackgroundColor="#65D0F4"
+    app:cardCornerRadius="28dp"
+    app:cardElevation="4dp"
+    app:strokeColor="#2373F4"
+    app:strokeWidth="3dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                app:cardBackgroundColor="#FFFFFF"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="0dp"
+                app:strokeColor="#2373F4"
+                app:strokeWidth="1.5dp">
+
+                <ImageView
+                    android:layout_width="17dp"
+                    android:layout_height="17dp"
+                    android:layout_gravity="center"
+                    android:contentDescription="Camera Icon"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/camera" />
+            </com.google.android.material.card.MaterialCardView>
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:layout_weight="1"
+                android:fontFamily="@font/heavitas"
+                android:text="PROFILE PICTURE"
+                android:textColor="#000000"
+                android:textSize="15sp" />
+
+            <ImageView
+                android:id="@+id/ivClosePhotoDialog"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:contentDescription="Close"
+                android:padding="3dp"
+                android:src="@drawable/ic_close"
+                app:tint="#000000" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:fontFamily="@font/garet"
+            android:text="Optional. Choose a JPG or PNG photo up to 5 MB."
+            android:textColor="#000000"
+            android:textSize="12sp" />
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:layout_marginTop="16dp"
+            app:cardBackgroundColor="#FFFFFF"
+            app:cardCornerRadius="50dp"
+            app:cardElevation="2dp"
+            app:strokeColor="#2373F4"
+            app:strokeWidth="2.5dp">
+
+            <ImageView
+                android:id="@+id/ivDialogPhotoPreview"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:contentDescription="Profile Photo Preview"
+                android:padding="20dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/user" />
+        </com.google.android.material.card.MaterialCardView>
+
+        <LinearLayout
+            android:id="@+id/errPhotoUpload"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:visibility="gone">
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="16dp"
+                android:layout_height="16dp"
+                app:cardBackgroundColor="#FF3131"
+                app:cardCornerRadius="8dp"
+                app:cardElevation="0dp"
+                app:strokeWidth="0dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:fontFamily="@font/heavitas"
+                    android:gravity="center"
+                    android:text="!"
+                    android:textColor="#FFFFFF"
+                    android:textSize="10sp" />
+            </com.google.android.material.card.MaterialCardView>
+
+            <TextView
+                android:id="@+id/tvPhotoUploadError"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="6dp"
+                android:layout_weight="1"
+                android:fontFamily="@font/garet"
+                android:textColor="#C8001E"
+                android:textSize="12sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnUploadPhoto"
+            android:layout_width="match_parent"
+            android:layout_height="46dp"
+            android:layout_marginTop="16dp"
+            android:backgroundTint="#F2F7A0"
+            android:fontFamily="@font/heavitas"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:text="UPLOAD NEW PHOTO"
+            android:textColor="#000000"
+            android:textSize="12sp"
+            app:cornerRadius="23dp"
+            app:icon="@drawable/camera"
+            app:iconGravity="textStart"
+            app:iconPadding="8dp"
+            app:iconSize="18dp"
+            app:iconTint="@null"
+            app:strokeColor="#000000"
+            app:strokeWidth="1.5dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnRemovePhoto"
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="#FFFFFF"
+            android:fontFamily="@font/heavitas"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:text="REMOVE PHOTO"
+            android:textColor="#C8001E"
+            android:textSize="12sp"
+            android:visibility="gone"
+            app:cornerRadius="22dp"
+            app:strokeColor="#FF3131"
+            app:strokeWidth="1.5dp" />
+
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>
