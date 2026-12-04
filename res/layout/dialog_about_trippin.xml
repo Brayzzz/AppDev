@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:cardBackgroundColor="#65D0F4"
+    app:cardCornerRadius="28dp"
+    app:cardElevation="4dp"
+    app:strokeColor="#2373F4"
+    app:strokeWidth="3dp">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="32dp"
+                    android:layout_height="32dp"
+                    app:cardBackgroundColor="#FFFFFF"
+                    app:cardCornerRadius="16dp"
+                    app:cardElevation="0dp"
+                    app:strokeColor="#2373F4"
+                    app:strokeWidth="1.5dp">
+
+                    <ImageView
+                        android:layout_width="17dp"
+                        android:layout_height="17dp"
+                        android:layout_gravity="center"
+                        android:contentDescription="About Icon"
+                        android:scaleType="fitCenter"
+                        android:src="@drawable/about" />
+                </com.google.android.material.card.MaterialCardView>
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="10dp"
+                    android:layout_weight="1"
+                    android:fontFamily="@font/heavitas"
+                    android:text="ABOUT TRIPPIN'"
+                    android:textColor="#000000"
+                    android:textSize="15sp" />
+
+            </LinearLayout>
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                app:cardBackgroundColor="#FFFFFF"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="0dp"
+                app:strokeColor="#000000"
+                app:strokeWidth="1.5dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_horizontal"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <ImageView
+                        android:layout_width="180dp"
+                        android:layout_height="56dp"
+                        android:contentDescription="Trippin Logo"
+                        android:scaleType="centerCrop"
+                        android:src="@drawable/trippin_logo" />
+
+                    <TextView
+                        android:id="@+id/tvAppVersion"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:background="@drawable/bg_category_pill"
+                        android:fontFamily="@font/heavitas"
+                        android:paddingStart="12dp"
+                        android:paddingTop="4dp"
+                        android:paddingEnd="12dp"
+                        android:paddingBottom="4dp"
+                        android:text="VERSION 1.0.0"
+                        android:textColor="#2373F4"
+                        android:textSize="9sp" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:fontFamily="@font/heavitas"
+                        android:gravity="center"
+                        android:text="Your next adventure, booked."
+                        android:textColor="#000000"
+                        android:textSize="12sp" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:fontFamily="@font/garet"
+                        android:gravity="center"
+                        android:lineSpacingExtra="2dp"
+                        android:text="Trippin' is a travel booking app for Philippine tours. We bring together handpicked trips, small groups, and local guides, so booking an island getaway is simple, clear, and honest."
+                        android:textColor="#333333"
+                        android:textSize="12sp" />
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:layout_marginTop="12dp"
+                        android:layout_marginBottom="12dp"
+                        android:background="#E6EEFF" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/heavitas"
+                        android:text="WHAT YOU CAN DO"
+                        android:textColor="#2373F4"
+                        android:textSize="11sp" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="6dp"
+                        android:fontFamily="@font/garet"
+                        android:lineSpacingExtra="3dp"
+                        android:text="• Browse and filter trips - Search Philippine destinations by category, duration, rating, and price.\n• Book a tour - Choose your travel dates, pick your preferred hotel, and get booking confirmation.\n• Manage bookings, tickets, and cancellations - View digital QR tickets, track ongoing or past trips, and check cancellation refund tiers in one place.\n• Keep your travel photos in albums - Organize and store your favorite vacation memories inside your travel profile."
+                        android:textColor="#000000"
+                        android:textSize="12sp" />
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:layout_marginTop="12dp"
+                        android:layout_marginBottom="10dp"
+                        android:background="#E6EEFF" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/heavitas"
+                        android:gravity="center"
+                        android:text="Made by 3ITA_Group#5 for ICS26011"
+                        android:textColor="#2373F4"
+                        android:textSize="10sp" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="3dp"
+                        android:fontFamily="@font/garet"
+                        android:gravity="center"
+                        android:text="© 2026 Trippin'. All rights reserved."
+                        android:textColor="#555555"
+                        android:textSize="11sp" />
+
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnCloseAboutTrippin"
+                android:layout_width="wrap_content"
+                android:layout_height="44dp"
+                android:layout_marginTop="14dp"
+                android:backgroundTint="#F2F7A0"
+                android:fontFamily="@font/heavitas"
+                android:insetTop="0dp"
+                android:insetBottom="0dp"
+                android:paddingStart="40dp"
+                android:paddingEnd="40dp"
+                android:text="CLOSE"
+                android:textColor="#000000"
+                android:textSize="12sp"
+                app:cornerRadius="22dp"
+                app:strokeColor="#000000"
+                app:strokeWidth="1.5dp" />
+
+        </LinearLayout>
+    </ScrollView>
+</com.google.android.material.card.MaterialCardView>
