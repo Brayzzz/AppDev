@@ -1,0 +1,403 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    app:cardBackgroundColor="#65D0F4"
+    app:cardCornerRadius="28dp"
+    app:cardElevation="4dp"
+    app:strokeColor="#2373F4"
+    app:strokeWidth="3dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="18dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                app:cardBackgroundColor="#FFFFFF"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="0dp"
+                app:strokeColor="#2373F4"
+                app:strokeWidth="1.5dp">
+
+                <ImageView
+                    android:layout_width="17dp"
+                    android:layout_height="17dp"
+                    android:layout_gravity="center"
+                    android:contentDescription="Help Support Icon"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/help_support" />
+            </com.google.android.material.card.MaterialCardView>
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:layout_weight="1"
+                android:fontFamily="@font/heavitas"
+                android:text="HELP AND SUPPORT"
+                android:textColor="#000000"
+                android:textSize="15sp" />
+
+            <ImageView
+                android:id="@+id/ivCloseHelpSupport"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:contentDescription="Close"
+                android:padding="3dp"
+                android:src="@drawable/ic_close"
+                app:tint="#000000" />
+        </LinearLayout>
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            app:cardBackgroundColor="#EAF0FF"
+            app:cardCornerRadius="14dp"
+            app:cardElevation="0dp"
+            app:strokeColor="#2373F4"
+            app:strokeWidth="1.5dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="12dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/heavitas"
+                    android:text="CONTACT CUSTOMER SUPPORT"
+                    android:textColor="#2373F4"
+                    android:textSize="10sp" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <ImageView
+                        android:layout_width="15dp"
+                        android:layout_height="15dp"
+                        android:contentDescription="Support Email Icon"
+                        android:scaleType="fitCenter"
+                        android:src="@drawable/mail" />
+
+                    <TextView
+                        android:id="@+id/tvSupportEmail"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="8dp"
+                        android:fontFamily="@font/garet"
+                        android:text="Email: support@trippin.ph"
+                        android:textColor="#000000"
+                        android:textSize="12sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <ImageView
+                        android:layout_width="15dp"
+                        android:layout_height="15dp"
+                        android:contentDescription="Support Phone Icon"
+                        android:scaleType="fitCenter"
+                        android:src="@drawable/phone_call" />
+
+                    <TextView
+                        android:id="@+id/tvSupportPhone"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="8dp"
+                        android:fontFamily="@font/garet"
+                        android:text="Phone: +63 917 874 7746"
+                        android:textColor="#000000"
+                        android:textSize="12sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <ImageView
+                        android:layout_width="15dp"
+                        android:layout_height="15dp"
+                        android:contentDescription="Support Hours Icon"
+                        android:scaleType="fitCenter"
+                        android:src="@drawable/support_hours" />
+
+                    <TextView
+                        android:id="@+id/tvSupportHours"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="8dp"
+                        android:fontFamily="@font/garet"
+                        android:text="Hours: Monday to Sunday, 8:00 AM – 8:00 PM (PHT)"
+                        android:textColor="#444444"
+                        android:textSize="11sp" />
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginTop="10dp"
+            android:layout_weight="1"
+            app:cardBackgroundColor="#FFFFFF"
+            app:cardCornerRadius="14dp"
+            app:cardElevation="0dp"
+            app:strokeColor="#000000"
+            app:strokeWidth="1.5dp">
+
+            <ScrollView
+                android:id="@+id/svHelpFaqs"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:fadeScrollbars="false"
+                android:scrollbars="vertical">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="14dp">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/heavitas"
+                        android:text="1. HOW DO I BOOK A TRIP ON TRIPPIN'?"
+                        android:textColor="#2373F4"
+                        android:textSize="11sp" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:fontFamily="@font/garet"
+                        android:lineSpacingExtra="2dp"
+                        android:text="Browse or filter our available Philippine destinations by category, duration, rating, or price. Select your preferred trip, choose your travel dates and hotel accommodation, enter the number of travelers, and complete the payment to confirm your booking."
+                        android:textColor="#000000"
+                        android:textSize="12sp" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="14dp"
+                        android:fontFamily="@font/heavitas"
+                        android:text="2. HOW WILL I KNOW IF MY BOOKING IS CONFIRMED?"
+                        android:textColor="#2373F4"
+                        android:textSize="11sp" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:fontFamily="@font/garet"
+                        android:lineSpacingExtra="2dp"
+                        android:text="Once your payment is verified, your booking status will update to Confirmed in the My Bookings tab. You will also receive a booking reference code and a digital QR ticket via the app and your registered email."
+                        android:textColor="#000000"
+                        android:textSize="12sp" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="14dp"
+                        android:fontFamily="@font/heavitas"
+                        android:text="3. WHERE CAN I FIND MY BOOKING TICKETS?"
+                        android:textColor="#2373F4"
+                        android:textSize="11sp" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:fontFamily="@font/garet"
+                        android:lineSpacingExtra="2dp"
+                        android:text="All confirmed bookings come with digital QR tickets located in the My Bookings tab. Simply present your QR ticket to your tour guide or hotel front desk upon arrival."
+                        android:textColor="#000000"
+                        android:textSize="12sp" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="14dp"
+                        android:fontFamily="@font/heavitas"
+                        android:text="4. CAN I CHOOSE MY OWN HOTEL FOR A TRIP?"
+                        android:textColor="#2373F4"
+                        android:textSize="11sp" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:fontFamily="@font/garet"
+                        android:lineSpacingExtra="2dp"
+                        android:text="Yes. Each trip page includes an Accommodations tab featuring 2 to 3 recommended partner hotels with photos, perks, and nightly rates. You can select your preferred available hotel during the booking process."
+                        android:textColor="#000000"
+                        android:textSize="12sp" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="14dp"
+                        android:fontFamily="@font/heavitas"
+                        android:text="5. WHAT IS INCLUDED IN THE TRIP PRICE?"
+                        android:textColor="#2373F4"
+                        android:textSize="11sp" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:fontFamily="@font/garet"
+                        android:lineSpacingExtra="2dp"
+                        android:text="Each trip package varies, so please check the Travel Details section on the trip page for a complete list of what is included (such as accommodations, guided tours, and transfers) and what is not included (such as airfare, travel insurance, and personal expenses)."
+                        android:textColor="#000000"
+                        android:textSize="12sp" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="14dp"
+                        android:fontFamily="@font/heavitas"
+                        android:text="6. HOW DO I CANCEL MY BOOKING AND GET A REFUND?"
+                        android:textColor="#2373F4"
+                        android:textSize="11sp" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:fontFamily="@font/garet"
+                        android:lineSpacingExtra="2dp"
+                        android:text="Go to the My Bookings tab, select the trip you wish to cancel, and submit a cancellation request. Refund amounts depend on how many days before departure you cancel: 100% for 14+ days prior, 50% for 7–13 days prior, and non-refundable for cancellations made less than 7 days before the trip."
+                        android:textColor="#000000"
+                        android:textSize="12sp" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="14dp"
+                        android:fontFamily="@font/heavitas"
+                        android:text="7. WHAT HAPPENS IF MY TRIP IS AFFECTED BY BAD WEATHER?"
+                        android:textColor="#2373F4"
+                        android:textSize="11sp" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:fontFamily="@font/garet"
+                        android:lineSpacingExtra="2dp"
+                        android:text="Your safety comes first. If a trip or activity is canceled due to typhoons, severe weather, or other unforeseen events, Trippin' will coordinate with our local partners to offer you a rescheduled date, an alternative itinerary, or a full refund."
+                        android:textColor="#000000"
+                        android:textSize="12sp" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="14dp"
+                        android:fontFamily="@font/heavitas"
+                        android:text="8. CAN MINORS JOIN A TRIPPIN' TOUR?"
+                        android:textColor="#2373F4"
+                        android:textSize="11sp" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:fontFamily="@font/garet"
+                        android:lineSpacingExtra="2dp"
+                        android:text="Users must be at least 18 years old to create bookings independently. However, minors may join eligible trips as long as they are accompanied by a parent, legal guardian, or authorized adult who will be responsible for them throughout the trip."
+                        android:textColor="#000000"
+                        android:textSize="12sp" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="14dp"
+                        android:fontFamily="@font/heavitas"
+                        android:text="9. HOW DO I SAVE MY VACATION PHOTOS IN THE APP?"
+                        android:textColor="#2373F4"
+                        android:textSize="11sp" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:fontFamily="@font/garet"
+                        android:lineSpacingExtra="2dp"
+                        android:text="You can upload and organize your favorite trip memories inside the Travel Albums feature found in your Trippin' profile."
+                        android:textColor="#000000"
+                        android:textSize="12sp" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="14dp"
+                        android:fontFamily="@font/heavitas"
+                        android:text="10. HOW CAN I CONTACT TRIPPIN' CUSTOMER SUPPORT?"
+                        android:textColor="#2373F4"
+                        android:textSize="11sp" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:fontFamily="@font/garet"
+                        android:lineSpacingExtra="2dp"
+                        android:text="If you need help with a booking, payment, or account concern, you can reach us through the following channels:"
+                        android:textColor="#000000"
+                        android:textSize="12sp" />
+
+                </LinearLayout>
+            </ScrollView>
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnCloseHelpSupport"
+            android:layout_width="wrap_content"
+            android:layout_height="44dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="#F2F7A0"
+            android:fontFamily="@font/heavitas"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:paddingStart="40dp"
+            android:paddingEnd="40dp"
+            android:text="CLOSE"
+            android:textColor="#000000"
+            android:textSize="12sp"
+            app:cornerRadius="22dp"
+            app:strokeColor="#000000"
+            app:strokeWidth="1.5dp" />
+
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>
